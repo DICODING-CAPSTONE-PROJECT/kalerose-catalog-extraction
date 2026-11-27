@@ -1,0 +1,11 @@
+﻿addon_id,item_class,name_std,price_raw,price_idr,price_type,condition_note,source_pages,validation_status
+AO-01,add_on,Premium Gold Stick,15K,15000,paid,,FRESH:5; ARTIFICIAL:5; SPECIAL:5; MONEY:6,candidate
+AO-02,add_on,Premium Envelope,25K,25000,paid,,FRESH:5; ARTIFICIAL:5; SPECIAL:5; MONEY:6,candidate
+AO-03,add_on,Graduation Doll,40K,40000,paid,,FRESH:5; ARTIFICIAL:5; SPECIAL:5; MONEY:6,candidate
+AO-04,add_on,Chocolate,30K,30000,paid,,FRESH:5; ARTIFICIAL:5; SPECIAL:5; MONEY:6,candidate
+AO-05,add_on,Greeting Card,Free,0,free,,FRESH:5; ARTIFICIAL:5; SPECIAL:5; MONEY:6,candidate
+AO-06,add_on,Photocard,15K,15000,paid,,FRESH:5; ARTIFICIAL:5; SPECIAL:5; MONEY:6,candidate
+AO-07,add_on,Polaroid,30K,30000,paid,,FRESH:5; ARTIFICIAL:5; SPECIAL:5; MONEY:6,candidate
+AO-08,add_on,Transparent Balloon,85K,85000,paid,,FRESH:5; ARTIFICIAL:5; SPECIAL:5; MONEY:6,candidate
+AO-09,add_on,Butterfly,10K,10000,paid,,FRESH:5; ARTIFICIAL:5; SPECIAL:5; MONEY:6,candidate
+AO-10,add_on,Paperbag,10k,10000,paid,"Teks sumber: 'Paperbag free min purchase 250.000' dengan harga 10k. Kemungkinan: Rp10.000, gratis untuk pembelian minimal Rp250.000. Perlu konfirmasi.",FRESH:5; ARTIFICIAL:5; SPECIAL:5; MONEY:6,needs_confirmation

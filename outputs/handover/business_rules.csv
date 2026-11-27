@@ -1,0 +1,27 @@
+﻿rule_id,rule_type,rule_summary,source_quote,found_in,verified,status,confirmation_note
+BR01,payment,Pembayaran penuh (lunas) via transfer setelah invoice diberikan,pembayaran secara penuh (lunas),FRESH:2; ARTIFICIAL:2; SPECIAL:2; MONEY:2,True,candidate,
+BR02,deposit,"Jika DP, minimal 50% dari total pembayaran",minimal 50% dari total pembayaran,FRESH:2; ARTIFICIAL:2; SPECIAL:2; MONEY:2,True,candidate,
+BR03,ordering,Order memakai format order dari admin; kesalahan akibat format kurang jelas di luar tanggung jawab Kalerose,format order yang diberikan oleh admin,FRESH:2; ARTIFICIAL:2; SPECIAL:2; MONEY:2,True,candidate,
+BR04,additional_fee,Revisi setelah produk selesai dirangkai dikenakan biaya tambahan (kecuali kesalahan Kalerose),dikenakan biaya tambahan,FRESH:2; ARTIFICIAL:2; SPECIAL:2; MONEY:2,True,candidate,
+BR05,policy,Produk tidak bisa mirip 100% dengan katalog,tidak bisa mirip 100%,FRESH:3; ARTIFICIAL:3; SPECIAL:3; MONEY:3,True,candidate,
+BR06,lead_time,Urgent order diproses kurang lebih 60 menit setelah pembayaran (tergantung size),kurang lebih 60 menit,FRESH:3; ARTIFICIAL:3; SPECIAL:3; MONEY:3,True,candidate,
+BR07,policy,Urgent order hanya bisa custom budget dan nuansa,hanya bisa custom budget dan nuansa,FRESH:3; ARTIFICIAL:3; SPECIAL:3; MONEY:3,True,candidate,
+BR08,policy,"Produk yang sudah dibayar tidak dapat direfund, dapat direschedule minimal H-2 (jam kerja)",tidak dapat direfund,FRESH:3; ARTIFICIAL:3; SPECIAL:3; MONEY:3,True,candidate,
+BR09,add_on,Paperbag: teks sumber 'Paperbag free min purchase 250.000' dengan harga 10K,min purchase 250.000,FRESH:5; ARTIFICIAL:5; SPECIAL:5; MONEY:6,True,needs_confirmation,"Kemungkinan: paperbag Rp10.000, gratis untuk pembelian minimal Rp250.000. Tafsiran ini belum dikonfirmasi pemilik."
+BR10,inclusion,"Harga Money Bouquet sudah termasuk bunga pemanis (baby breath/caspea/sejenisnya), bukan bunga utama",bunga pemanis,MONEY:5,True,candidate,
+BR11,cash_value,Harga Money Bouquet belum termasuk uang yang digunakan,harga belum termasuk uang yang digunakan,MONEY:5,True,candidate,
+BR12,additional_fee,Harga Money Bouquet belum termasuk jika klien menambah jenis bunga lainnya,menambah jenis bunga lainnya,MONEY:5,True,candidate,
+BR13,pricing,Money Bouquet lebih dari 100 lembar: hubungi admin (tidak ada harga tetap),contact us,MONEY:4,True,candidate,
+BR14,inclusion,Harga Money Bouquet sudah termasuk greeting card,greeting card,MONEY:5,True,candidate,
+BR15,inclusion,Harga Money Bouquet sudah termasuk jasa tukar uang baru,tukar uang baru,MONEY:5,True,candidate,
+BR16,inclusion,Harga Money Bouquet sudah termasuk garansi keamanan saat pengiriman dan penitipan,garansi keamanan,MONEY:5,True,candidate,
+BR17,delivery,Produk dikirim via kurir online (bike / car),dikirim via kurir online,FRESH:2; ARTIFICIAL:2; SPECIAL:2; MONEY:2,True,candidate,
+BR18,delivery,Admin mengirim konfirmasi foto produk sebelum pengiriman,konfirmasi foto produk sebelum melakukan pengiriman,FRESH:2; ARTIFICIAL:2; SPECIAL:2; MONEY:2,True,candidate,
+BR19,delivery,Pengiriman diproses setelah ada persetujuan customer,setelah persetujuan customer,FRESH:2; ARTIFICIAL:2; SPECIAL:2; MONEY:2,True,candidate,
+BR20,liability,Kerusakan atau keterlambatan dalam perjalanan di luar tanggung jawab Kalerose,keterlambatan dalam perjalanan,FRESH:2; ARTIFICIAL:2; SPECIAL:2; MONEY:2,True,candidate,
+BR21,schedule_change,Perubahan hari/waktu pengiriman atau pengambilan dikonfirmasi ke admin minimal H-1 (jam kerja),perubahan hari/waktu pengiriman/pengambilan,FRESH:3; ARTIFICIAL:3; SPECIAL:3; MONEY:3,True,candidate,
+BR22,ordering,Perubahan pada format order yang sudah diisi harus segera dikonfirmasi ke admin,perubahan dalam format order,FRESH:2; ARTIFICIAL:2; SPECIAL:2; MONEY:2,True,candidate,
+BR23,ordering,Orderan diproses setelah pembayaran dilakukan,diproses setelah melakukan pembayaran,FRESH:3; ARTIFICIAL:3; SPECIAL:3; MONEY:3,True,candidate,
+BR24,fulfilment,"Bunga, wrapping, dan pita menyesuaikan stock toko",menyesuaikan stock toko,FRESH:3; ARTIFICIAL:3; SPECIAL:3; MONEY:3,True,candidate,
+GAP01,pricing_gap,"Ukuran bouquet (Cut Flower, Kale Mini/Small/Medium/Large) hanya berupa gambar. Harga atau dimensi per ukuran tidak tertulis. Belum jelas apakah harga produk berlaku untuk satu ukuran tertentu.",,FRESH:4; ARTIFICIAL:4; SPECIAL:4,True,needs_confirmation,Tanyakan ukuran yang berlaku untuk harga tiap produk.
+GAP02,pricing_gap,"Produk dengan harga 0 atau '-' di katalog (lihat price_validation): tidak diketahui apakah gratis, tidak dijual, atau harga belum diisi.",,lihat price_validation.csv,True,needs_confirmation,Tanyakan harga atau status produk tersebut ke pemilik.

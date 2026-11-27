@@ -1,0 +1,16 @@
+﻿file,role,used_by,rows,sha256
+product_master.csv,"Product Master: satu baris per kandidat produk, ID stabil","Transaksi, RAG, Website/API",342,c69d794e3bf1a9a4366cf0844697698b6ad4edf41e459a0bc044491a994a3eb7
+product_attributes.csv,Atribut terstruktur produk (resmi dan petunjuk dari nama),"Website/API, Transaksi",342,0efa3d170420291a8bbd43243ef128c645c5e6a39512914d435cd44f1d1bb204
+product_knowledge.csv,Kalimat pengetahuan per produk + status kesiapan RAG,Chatbot RAG,342,0fd2e8f3a3fa8a7ac44a4adfe7e8dd88126bb07e5d1a3a5a300f869341f96dac
+price_validation.csv,Hasil validasi harga dan penanda,Semua,342,324b238c4214f4027beed717b11a59fbccb4da28930600445287a056245a9895
+collection_knowledge.csv,Narasi koleksi (disalin dari katalog),Chatbot RAG,27,5e824258a988766ea0eb8ee345586cb192177241b1f2f9c32ec76f3e59e5e864
+policy_knowledge.csv,"Aturan, add-on, tarif dalam potongan teks + include_in_rag",Chatbot RAG,43,68c838325ed7f5e79b7c01d48c743f4bd5a929b3520ed9b17800cf72dc1829da
+business_rules.csv,Aturan bisnis dengan kutipan sumber,Semua,26,1e2aa481380c878a6595b3521932a8d4591927c756f9d9861583ba13d28f360b
+addons_clean.csv,Add-on (bukan produk),"Website/API, RAG",10,34a00349b457ae2845677d5a9205d4de9fb8658f2f9e3e07c68eaf28045cc8d3
+service_rates_money.csv,Tarif jasa Money Bouquet per rentang lembar (bukan produk),"Website/API, RAG",7,b4b3e643afbb3bf743b8ec77950146606584bab28cd394f6453e20649e29d023
+fe_field_coverage.csv,Kolom tabel products FE mana yang bisa diisi dari katalog,FE (Website/API),9,5409428dc538d14ab6b81a4023722f31f9608aca2d731d9d9eb4703d67d03a0e
+product_id_registry.csv,"Registri ID: jangan dihapus, menjaga ID tetap stabil",Tim data,342,a6e7ada281dfc0b478440a78691229c15bac6e3193522202b0723df763e9fcc2
+exception_report.csv,Temuan dan pertanyaan yang belum terjawab,Semua,33,c60f91205ce6728968538995dbe4343073ec5ff606530e0fac80cb9d80a5cee4
+qa_checks.csv,Hasil pemeriksaan kualitas,Tim data,38,551a286ae1c1487983b19c891ba45c1ef2247718c1d6a549fc6f831061f40adc
+cleaning_log.csv,Log aturan cleaning,Tim data,8,41cf632130148483161f1c4ddc12b98ce202efc450e4814fdd72d5f803d93410
+source_audit.csv,Audit sumber PDF (hash SHA-256),Tim data,4,92dbea9688e29016dc8546b87e2334d4488782e39aef95996870f7b516d9ed2c

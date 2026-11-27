@@ -1,0 +1,39 @@
+﻿check_id,area,description,rows_with_issue,passed
+QA01,id,product_id unik di Product Master,0,True
+QA02,id,product_id tidak kosong dan berformat KR-(FRE|ART|SPC)-0000,0,True
+QA03,id,Setiap product_id ada di registri ID,0,True
+QA04,id,raw_id unik (jejak ke data mentah),0,True
+QA05,id,"Product Master, atribut, price_validation, dan product_knowledge memuat product_id yang sama",0,True
+QA06-product_id,missing,Kolom wajib 'product_id' terisi semua,0,True
+QA06-name_std,missing,Kolom wajib 'name_std' terisi semua,0,True
+QA06-name_raw,missing,Kolom wajib 'name_raw' terisi semua,0,True
+QA06-product_type,missing,Kolom wajib 'product_type' terisi semua,0,True
+QA06-collection,missing,Kolom wajib 'collection' terisi semua,0,True
+QA06-collection_type,missing,Kolom wajib 'collection_type' terisi semua,0,True
+QA06-source_catalog,missing,Kolom wajib 'source_catalog' terisi semua,0,True
+QA06-source_file,missing,Kolom wajib 'source_file' terisi semua,0,True
+QA06-source_page,missing,Kolom wajib 'source_page' terisi semua,0,True
+QA06-position_on_page,missing,Kolom wajib 'position_on_page' terisi semua,0,True
+QA06-raw_id,missing,Kolom wajib 'raw_id' terisi semua,0,True
+QA07,category,Semua koleksi terpetakan (collection_type bukan 'unmapped'),0,True
+QA08,category,product_type hanya fresh_flower / artificial_flower / special_arrangement,0,True
+QA09,price,Semua produk punya harga valid (price_status = ok),3,False
+QA10,price,Tidak ada harga negatif atau nol di antara harga terisi,0,True
+QA11,price,Harga kelipatan 5.000,0,True
+QA12,duplicate,Tidak ada nama kembar dalam satu katalog,10,False
+QA13,duplicate,"Tidak ada baris kembar penuh (nama, katalog, harga, koleksi sama)",2,False
+QA14,image,Semua produk punya image_file,0,True
+QA15,image,File gambar benar-benar ada di disk,0,True
+QA16,image,Tidak ada dua produk memakai foto yang persis sama,6,False
+QA17,provenance,source_file tiap produk ada di data/raw/,0,True
+QA18,provenance,source_page berupa angka positif,0,True
+QA19,status,Tidak ada yang berstatus approved tanpa persetujuan (semua harus pending),0,True
+QA20,status,validation_status hanya candidate / needs_confirmation,0,True
+QA21,knowledge,Semua collection_key produk ada di collection_knowledge,0,True
+QA22,knowledge,knowledge_text produk tidak berisi nan/NA,0,True
+QA23,knowledge,Narasi koleksi tidak hilang/terpotong (intro_check dan persona_check = ok),6,False
+QA24,knowledge,Teks narasi koleksi tidak berisi sisa judul/huruf terpecah,0,True
+QA25,knowledge,Chunk kebijakan yang masuk RAG hanya yang berstatus candidate,0,True
+QA26,consistency,Harga di Product Master sama dengan price_validation,0,True
+QA27,consistency,Harga dan koleksi di Product Master sama dengan atribut,0,True
+QA28,sanity,Jumlah produk tiap katalog kelipatan 4 (4 produk per halaman). Gagal belum tentu salah: halaman terakhir koleksi bisa berisi kurang dari 4,1,False

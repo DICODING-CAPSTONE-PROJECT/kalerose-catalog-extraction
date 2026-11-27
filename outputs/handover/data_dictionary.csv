@@ -1,0 +1,143 @@
+﻿file,column,dtype,description,example,n_rows,n_blank,n_unique
+product_master.csv,product_id,text,"ID unik dan stabil untuk produk, format KR-<FRE|ART|SPC>-0000. Dipakai sebagai penghubung ke data transaksi dan knowledge. Tidak berubah walau dijalankan ulang.",KR-ART-0001,342,0,342
+product_master.csv,name_std,text,"Nama produk yang sudah distandarkan (Title Case, tanpa underscore). Tidak dikoreksi bila diduga typo.",Pink Bloom,342,0,323
+product_master.csv,name_raw,text,Nama produk persis seperti di katalog PDF.,PINK BLOOM,342,0,323
+product_master.csv,product_type,text,"Jenis produk dari katalog sumber: fresh_flower, artificial_flower, special_arrangement.",artificial_flower,342,0,3
+product_master.csv,collection,text,"Koleksi/edisi tempat produk muncul di katalog (mis. Pink, Bloombox, Vas).",Pink,342,0,18
+product_master.csv,collection_type,text,"Jenis pengelompokan koleksi: color_theme, flower_type, arrangement_type, product_line.",color_theme,342,0,4
+product_master.csv,price_idr,integer,Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-'.,450000,342,3,51
+product_master.csv,price_status,text,"Status harga di sumber: ok, zero_in_source, missing_in_source, unparseable.",ok,342,0,3
+product_master.csv,image_file,text,Path relatif ke file foto produk (JPEG). Belum berupa URL.,data/interim/images/artificial/artificial_p008_1.jpg,342,0,342
+product_master.csv,source_catalog,text,"Katalog sumber: FRESH, ARTIFICIAL, SPECIAL, MONEY.",ARTIFICIAL,342,0,3
+product_master.csv,source_file,text,Nama file PDF sumber.,Catalogue Artificial Flower Kalerose 2026.pdf,342,0,3
+product_master.csv,source_page,integer,Nomor halaman di PDF sumber (mulai 1).,8,342,0,52
+product_master.csv,position_on_page,integer,"Posisi produk pada halaman (1-4, kiri ke kanan).",1,342,0,4
+product_master.csv,raw_id,text,ID baris di data mentah hasil ekstraksi (data/interim/products_raw.csv). Untuk menelusuri ke sumber.,RAW-ART-0001,342,0,342
+product_master.csv,validation_status,text,candidate = tidak ada masalah terdeteksi; needs_confirmation = ada hal yang harus dikonfirmasi. Bukan persetujuan bisnis.,candidate,342,0,2
+product_master.csv,approval_status,text,Persetujuan pemilik bisnis. Selalu 'pending' sampai ada persetujuan nyata.,pending,342,0,1
+product_master.csv,review_reasons,text,"Alasan produk perlu ditinjau (price:..., flag:..., dup_name_in_catalog), dipisah ';'.",dup_name_in_catalog,342,291,10
+product_attributes.csv,product_id,text,"ID unik dan stabil untuk produk, format KR-<FRE|ART|SPC>-0000. Dipakai sebagai penghubung ke data transaksi dan knowledge. Tidak berubah walau dijalankan ulang.",KR-ART-0001,342,0,342
+product_attributes.csv,name_std,text,"Nama produk yang sudah distandarkan (Title Case, tanpa underscore). Tidak dikoreksi bila diduga typo.",Pink Bloom,342,0,323
+product_attributes.csv,product_type,text,"Jenis produk dari katalog sumber: fresh_flower, artificial_flower, special_arrangement.",artificial_flower,342,0,3
+product_attributes.csv,material,text,"Bahan: fresh (katalog Fresh), artificial (katalog Artificial), unknown (Special tidak menyebut bahan).",artificial,342,0,3
+product_attributes.csv,material_status,text,stated_in_catalog atau not_in_catalog.,stated_in_catalog,342,0,2
+product_attributes.csv,collection,text,"Koleksi/edisi tempat produk muncul di katalog (mis. Pink, Bloombox, Vas).",Pink,342,0,18
+product_attributes.csv,collection_type,text,"Jenis pengelompokan koleksi: color_theme, flower_type, arrangement_type, product_line.",color_theme,342,0,4
+product_attributes.csv,color_theme,text,"Tema warna koleksi (resmi), kosong jika koleksi bukan berbasis warna.",Pink,342,118,11
+product_attributes.csv,flower_type_collection,text,"Jenis bunga koleksi (resmi), kosong jika koleksi bukan berbasis jenis bunga.",Lily,342,310,4
+product_attributes.csv,arrangement_type,text,"Jenis rangkaian koleksi (resmi): Bloombox, Vas, Bag & Cake, Standing.",Bloombox,342,264,5
+product_attributes.csv,product_line,text,"Lini produk koleksi (resmi), mis. Pelite.",Pelite,342,334,2
+product_attributes.csv,price_idr,integer,Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-'.,450000,342,3,51
+product_attributes.csv,price_status,text,"Status harga di sumber: ok, zero_in_source, missing_in_source, unparseable.",ok,342,0,3
+product_attributes.csv,image_file,text,Path relatif ke file foto produk (JPEG). Belum berupa URL.,data/interim/images/artificial/artificial_p008_1.jpg,342,0,342
+product_attributes.csv,hint_color,text,PETUNJUK dari kata warna di nama produk. Belum dikonfirmasi.,pink,342,201,10
+product_attributes.csv,hint_flower,text,PETUNJUK dari kata jenis bunga di nama produk. Belum dikonfirmasi.,tulip,342,291,6
+product_attributes.csv,hint_occasion,text,PETUNJUK momen (mis. graduation dari kata 'Grad'). Belum dikonfirmasi; bukan atribut resmi.,graduation (wisuda),342,336,2
+product_attributes.csv,hint_material,text,PETUNJUK bahan dari awalan 'AR' (dugaan artificial). Belum dikonfirmasi.,artificial,342,330,2
+product_attributes.csv,hint_status,text,Penanda bahwa baris punya petunjuk yang belum dikonfirmasi (derived_from_name_unconfirmed).,derived_from_name_unconfirmed,342,155,2
+product_attributes.csv,hint_note,text,"Peringatan terkait petunjuk, mis. warna di nama berbeda dari warna koleksi.",warna di nama (white) berbeda dari koleksi (Pink),342,325,7
+product_attributes.csv,collection_note,text,Catatan pengelompokan koleksi yang berupa asumsi atau diduga typo.,nama koleksi 'Pelite' kemungkinan typo 'Petite',342,314,4
+product_attributes.csv,source_catalog,text,"Katalog sumber: FRESH, ARTIFICIAL, SPECIAL, MONEY.",ARTIFICIAL,342,0,3
+product_attributes.csv,source_page,integer,Nomor halaman di PDF sumber (mulai 1).,8,342,0,52
+product_attributes.csv,position_on_page,integer,"Posisi produk pada halaman (1-4, kiri ke kanan).",1,342,0,4
+product_attributes.csv,validation_status,text,candidate = tidak ada masalah terdeteksi; needs_confirmation = ada hal yang harus dikonfirmasi. Bukan persetujuan bisnis.,candidate,342,0,2
+product_knowledge.csv,product_id,text,"ID unik dan stabil untuk produk, format KR-<FRE|ART|SPC>-0000. Dipakai sebagai penghubung ke data transaksi dan knowledge. Tidak berubah walau dijalankan ulang.",KR-ART-0001,342,0,342
+product_knowledge.csv,name_std,text,"Nama produk yang sudah distandarkan (Title Case, tanpa underscore). Tidak dikoreksi bila diduga typo.",Pink Bloom,342,0,323
+product_knowledge.csv,knowledge_text,text,"Satu kalimat per produk, hanya dari fakta terstruktur (nama, jenis, koleksi, harga). Bahasa Indonesia.",Pink Bloom adalah bunga artifisial dari koleksi Pink (tema warna) di katalog Kal,342,0,341
+product_knowledge.csv,collection_key,text,"Kunci ke collection_knowledge.csv, format KATALOG|Koleksi.",ARTIFICIAL|Pink,342,0,26
+product_knowledge.csv,rag_status,text,"ready, draft_pending_price_validation, needs_confirmation, atau no_price. Menentukan boleh tidaknya dipakai chatbot.",draft_pending_price_validation,342,0,3
+product_knowledge.csv,price_validation_result,text,Hasil validasi harga dari price_validation.csv.,pending_pricelist,342,0,2
+product_knowledge.csv,validation_status,text,candidate = tidak ada masalah terdeteksi; needs_confirmation = ada hal yang harus dikonfirmasi. Bukan persetujuan bisnis.,candidate,342,0,2
+price_validation.csv,product_id,text,"ID unik dan stabil untuk produk, format KR-<FRE|ART|SPC>-0000. Dipakai sebagai penghubung ke data transaksi dan knowledge. Tidak berubah walau dijalankan ulang.",KR-ART-0001,342,0,342
+price_validation.csv,name_std,text,"Nama produk yang sudah distandarkan (Title Case, tanpa underscore). Tidak dikoreksi bila diduga typo.",Pink Bloom,342,0,323
+price_validation.csv,source_catalog,text,"Katalog sumber: FRESH, ARTIFICIAL, SPECIAL, MONEY.",ARTIFICIAL,342,0,3
+price_validation.csv,price_idr,integer,Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-'.,450000,342,3,51
+price_validation.csv,pricelist_price_idr,text,Harga dari file pricelist (jika ada).,,342,342,1
+price_validation.csv,price_diff,text,Selisih harga katalog dikurangi harga pricelist. Kosong bila belum ada pricelist.,,342,342,1
+price_validation.csv,validation_result,text,"match, mismatch, not_in_pricelist, ambiguous_name_needs_catalog, no_catalog_price, pricelist_has_conflicting_prices, pricelist_price_unreadable, pending_pricelist.",pending_pricelist,342,0,2
+price_validation.csv,internal_flags,text,"Penanda validasi internal (harga ganjil, pencilan, nama kembar harga beda), dipisah ';'.",price_outlier_for_type,342,324,5
+price_validation.csv,action_needed,text,Tindakan yang disarankan untuk baris ini.,Menunggu file pricelist,342,0,2
+collection_knowledge.csv,collection_key,text,"Kunci koleksi, format KATALOG|Koleksi.",ARTIFICIAL|Blue,27,0,27
+collection_knowledge.csv,source_catalog,text,"Katalog sumber: FRESH, ARTIFICIAL, SPECIAL, MONEY.",ARTIFICIAL,27,0,4
+collection_knowledge.csv,collection,text,"Koleksi/edisi tempat produk muncul di katalog (mis. Pink, Bloombox, Vas).",Blue,27,0,19
+collection_knowledge.csv,n_products,integer,Jumlah produk di koleksi ini.,16,27,0,9
+collection_knowledge.csv,intro_text,text,"Narasi pembuka koleksi, disalin dari katalog (Inggris).","A blue flower bouquet embodies calm, serenity, and wisdom. The color blue peace,",27,1,19
+collection_knowledge.csv,intro_check,text,"ok, check_end (periksa akhir kalimat), atau missing.",ok,27,0,2
+collection_knowledge.csv,persona_text,text,"Narasi 'suited for' (cocok untuk siapa) koleksi, disalin dari katalog (Inggris).","suited for people who are calm, thoughtful, and introspective. It matches those ",27,6,14
+collection_knowledge.csv,persona_check,text,"ok, check_end, atau missing.",ok,27,0,2
+collection_knowledge.csv,language,text,Bahasa teks (en).,en,27,0,1
+collection_knowledge.csv,source_pages,text,"Halaman sumber, format KATALOG:halaman dipisah ';'.",intro:29; persona:30,27,0,23
+policy_knowledge.csv,chunk_id,text,"ID potongan teks (RULE-..., ADDON-..., RATE-...).",RULE-BR01,43,0,43
+policy_knowledge.csv,chunk_type,text,"rule, add_on, atau service_rate.",rule,43,0,3
+policy_knowledge.csv,text,text,Isi potongan teks yang boleh dibaca chatbot.,Pembayaran penuh (lunas) via transfer setelah invoice diberikan,43,0,43
+policy_knowledge.csv,status,text,"candidate, needs_confirmation, atau unverified.",candidate,43,0,2
+policy_knowledge.csv,source_ref,text,Referensi sumber (katalog:halaman).,FRESH:2; ARTIFICIAL:2; SPECIAL:2; MONEY:2,43,0,7
+policy_knowledge.csv,note,text,Catatan konfirmasi bila status bukan candidate.,"Kemungkinan: paperbag Rp10.000, gratis untuk pembelian minimal Rp250.000. Tafsir",43,39,5
+policy_knowledge.csv,include_in_rag,boolean,True hanya jika status candidate. Yang False belum boleh dipakai chatbot.,True,43,0,2
+policy_knowledge.csv,exclusion_reason,text,Alasan tidak masuk RAG.,status=needs_confirmation,43,38,2
+business_rules.csv,rule_id,text,ID aturan: BRxx (kutipan katalog) atau GAPxx (informasi yang tidak tertulis).,BR01,26,0,26
+business_rules.csv,rule_type,text,"Jenis aturan: payment, deposit, delivery, lead_time, inclusion, cash_value, dll.",payment,26,0,15
+business_rules.csv,rule_summary,text,Ringkasan satu aturan.,Pembayaran penuh (lunas) via transfer setelah invoice diberikan,26,0,26
+business_rules.csv,source_quote,text,Kutipan asli (huruf kecil) yang diperiksa keberadaannya di teks katalog.,pembayaran secara penuh (lunas),26,2,25
+business_rules.csv,found_in,text,Halaman tempat kutipan ditemukan (katalog:halaman).,FRESH:2; ARTIFICIAL:2; SPECIAL:2; MONEY:2,26,0,7
+business_rules.csv,verified,boolean,True bila kutipan ada di teks katalog (bukan jaminan ringkasan benar).,True,26,0,1
+business_rules.csv,status,text,"candidate, needs_confirmation, unverified.",candidate,26,0,2
+business_rules.csv,confirmation_note,text,Hal yang harus dikonfirmasi.,"Kemungkinan: paperbag Rp10.000, gratis untuk pembelian minimal Rp250.000. Tafsir",26,23,4
+addons_clean.csv,addon_id,text,ID add-on (AO-xx).,AO-01,10,0,10
+addons_clean.csv,item_class,text,Selalu 'add_on' (bukan produk).,add_on,10,0,1
+addons_clean.csv,name_std,text,"Nama produk yang sudah distandarkan (Title Case, tanpa underscore). Tidak dikoreksi bila diduga typo.",Premium Gold Stick,10,0,10
+addons_clean.csv,price_raw,text,"Harga di katalog apa adanya (mis. 15K, Free).",15K,10,0,8
+addons_clean.csv,price_idr,integer,Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-'.,15000,10,0,7
+addons_clean.csv,price_type,text,free atau paid.,paid,10,0,2
+addons_clean.csv,condition_note,text,Catatan ketentuan (mis. Paperbag).,Teks sumber: 'Paperbag free min purchase 250.000' dengan harga 10k. Kemungkinan:,10,9,2
+addons_clean.csv,source_pages,text,"Halaman sumber, format KATALOG:halaman dipisah ';'.",FRESH:5; ARTIFICIAL:5; SPECIAL:5; MONEY:6,10,0,1
+addons_clean.csv,validation_status,text,candidate atau needs_confirmation.,candidate,10,0,2
+service_rates_money.csv,rate_id,text,ID tarif (MB-xx).,MB-01,7,0,7
+service_rates_money.csv,item_class,text,Selalu 'service_rate' (bukan produk).,service_rate,7,0,1
+service_rates_money.csv,unit,text,Satuan tarif: lembar.,lembar,7,0,1
+service_rates_money.csv,min_units,integer,Jumlah lembar minimum rentang.,1,7,0,7
+service_rates_money.csv,max_units,text,Jumlah lembar maksimum rentang. Kosong untuk '>100'.,20.0,7,1,7
+service_rates_money.csv,price_idr,text,Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-'.,280000.0,7,1,7
+service_rates_money.csv,price_type,text,fixed atau contact_us.,fixed,7,0,2
+service_rates_money.csv,price_raw,text,Harga di katalog apa adanya (mis. 280K).,280K,7,0,7
+service_rates_money.csv,tier_raw,text,Rentang lembar di katalog apa adanya.,1 – 20,7,0,7
+service_rates_money.csv,source_page,integer,Halaman sumber.,4,7,0,1
+service_rates_money.csv,source_catalog,text,Selalu MONEY.,MONEY,7,0,1
+service_rates_money.csv,validation_status,text,candidate atau needs_confirmation.,candidate,7,0,2
+fe_field_coverage.csv,fe_table,text,Nama tabel FE (products).,products,9,0,1
+fe_field_coverage.csv,fe_column,text,Nama kolom di tabel FE.,id,9,0,9
+fe_field_coverage.csv,fe_type,text,Tipe/keterangan kolom menurut Database_Calerose.pdf.,"VARCHAR(50), format prod-xxx (nanoid)",9,0,9
+fe_field_coverage.csv,our_source,text,Kolom/dataset kita yang bisa mengisinya.,product_id (format KR-XXX-0000),9,0,8
+fe_field_coverage.csv,status,text,"ready, validated, pending_pricelist, needs_mapping, needs_upload, derived_unconfirmed, partial, not_in_catalog, system.",needs_mapping,9,0,8
+fe_field_coverage.csv,note,text,Penjelasan dan tindak lanjut.,342 produk punya product_id stabil. Format berbeda dari FE; sepakati apakah KR-.,9,0,9
+product_id_registry.csv,source_key,text,Kunci sumber: katalog|halaman|posisi|nama asli.,ARTIFICIAL|8|1|PINK BLOOM,342,0,342
+product_id_registry.csv,product_id,text,ID yang pernah diberikan. Tidak pernah dipakai ulang.,KR-ART-0001,342,0,342
+product_id_registry.csv,assigned_on,text,Tanggal ID diberikan (UTC).,2026-11-27,342,0,1
+exception_report.csv,exception_id,text,"Nomor temuan dalam satu run (EX-001, ...).",EX-001,33,0,33
+exception_report.csv,severity,text,"critical, high, medium, info.",high,33,0,3
+exception_report.csv,category,text,"Kategori temuan (id, price, name, duplicate, image, category, knowledge, business_rule, schema, source).",price,33,0,9
+exception_report.csv,item_ref,text,product_id atau rule_id yang terdampak (kosong bila banyak baris).,KR-ART-0058,33,13,21
+exception_report.csv,description,text,Isi temuan.,Pricelist terpisah belum tersedia: harga produk belum bisa divalidasi,33,0,33
+exception_report.csv,evidence,text,Bukti singkat.,339 dari 342 produk berstatus pending_pricelist,33,2,31
+exception_report.csv,question,text,Pertanyaan yang perlu dijawab.,"Apakah ada file pricelist untuk produk Fresh, Artificial, dan Special? Jika tida",33,8,23
+exception_report.csv,ask_who,text,"owner, FE, team, atau none.",team,33,0,4
+exception_report.csv,status,text,open sampai dijawab (diubah manual).,open,33,0,1
+qa_checks.csv,check_id,text,ID pemeriksaan QAxx.,QA01,38,0,38
+qa_checks.csv,area,text,"Area pemeriksaan (id, missing, price, image, ...).",id,38,0,11
+qa_checks.csv,description,text,Apa yang diperiksa.,product_id unik di Product Master,38,0,38
+qa_checks.csv,rows_with_issue,integer,Jumlah baris bermasalah.,0,38,0,6
+qa_checks.csv,passed,boolean,True bila lulus.,True,38,0,2
+cleaning_log.csv,rule_id,text,ID aturan cleaning (Cxx).,C01,8,0,8
+cleaning_log.csv,description,text,Isi aturan.,Standarkan nama: Title Case + hapus underscore/spasi ganda (rows_affected = bari,8,0,8
+cleaning_log.csv,rows_before,integer,Jumlah baris sebelum.,342,8,0,3
+cleaning_log.csv,rows_after,integer,Jumlah baris sesudah.,342,8,0,3
+cleaning_log.csv,rows_affected,integer,Jumlah baris terdampak.,20,8,0,7
+source_audit.csv,catalog,text,Kode katalog.,FRESH,4,0,4
+source_audit.csv,filename,text,Nama file PDF.,Catalogue Fresh Flower Kalerose 2026.pdf,4,0,4
+source_audit.csv,sha256,text,Hash SHA-256 file PDF (identitas versi).,e5829fc0303ac49c21fc15c2e594a96250e4ecee3b5be27a58f373242ccb90ee,4,0,4
+source_audit.csv,size_mb,text,Ukuran file (MB).,13.05,4,0,4
+source_audit.csv,pages,integer,Jumlah halaman.,74,4,0,4
+source_audit.csv,pages_with_text,integer,Jumlah halaman dengan text layer.,74,4,0,4
+source_audit.csv,page_width,integer,Lebar halaman (pt).,1440,4,0,1
+source_audit.csv,page_height,integer,Tinggi halaman (pt).,810,4,0,1
+source_audit.csv,creator,text,Metadata pembuat PDF.,Canva,4,0,1
