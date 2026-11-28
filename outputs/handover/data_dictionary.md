@@ -67,8 +67,8 @@ Kalimat pengetahuan per produk + status kesiapan RAG. Dipakai oleh: Chatbot RAG.
 | `name_std` | text | Nama produk yang sudah distandarkan (Title Case, tanpa underscore). Tidak dikoreksi bila diduga typo. | Pink Bloom | 0 |
 | `knowledge_text` | text | Satu kalimat per produk, hanya dari fakta terstruktur (nama, jenis, koleksi, harga). Bahasa Indonesia. | Pink Bloom adalah bunga artifisial dari koleksi Pink (tema warna) di katalog Kal | 0 |
 | `collection_key` | text | Kunci ke collection_knowledge.csv, format KATALOG\|Koleksi. | ARTIFICIAL\|Pink | 0 |
-| `rag_status` | text | ready, draft_pending_price_validation, needs_confirmation, atau no_price. Menentukan boleh tidaknya dipakai chatbot. | draft_pending_price_validation | 0 |
-| `price_validation_result` | text | Hasil validasi harga dari price_validation.csv. | pending_pricelist | 0 |
+| `rag_status` | text | ready, needs_confirmation, atau no_price. Menentukan boleh tidaknya dipakai chatbot. | ready | 0 |
+| `price_validation_result` | text | Hasil validasi harga dari price_validation.csv. | official_catalog_price | 0 |
 | `validation_status` | text | candidate = tidak ada masalah terdeteksi; needs_confirmation = ada hal yang harus dikonfirmasi. Bukan persetujuan bisnis. | candidate | 0 |
 
 ## price_validation.csv
@@ -81,11 +81,11 @@ Hasil validasi harga dan penanda. Dipakai oleh: Semua. Baris: 342.
 | `name_std` | text | Nama produk yang sudah distandarkan (Title Case, tanpa underscore). Tidak dikoreksi bila diduga typo. | Pink Bloom | 0 |
 | `source_catalog` | text | Katalog sumber: FRESH, ARTIFICIAL, SPECIAL, MONEY. | ARTIFICIAL | 0 |
 | `price_idr` | integer | Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-'. | 450000 | 3 |
-| `pricelist_price_idr` | text | Harga dari file pricelist (jika ada). |  | 342 |
-| `price_diff` | text | Selisih harga katalog dikurangi harga pricelist. Kosong bila belum ada pricelist. |  | 342 |
-| `validation_result` | text | match, mismatch, not_in_pricelist, ambiguous_name_needs_catalog, no_catalog_price, pricelist_has_conflicting_prices, pricelist_price_unreadable, pending_pricelist. | pending_pricelist | 0 |
+| `pricelist_price_idr` | text | Harga dari file pricelist terpisah. Kosong karena saat ini tidak ada pricelist terpisah. |  | 342 |
+| `price_diff` | text | Selisih harga katalog dikurangi harga pricelist terpisah. Kosong karena tidak ada pricelist terpisah (sumber harga = katalog resmi Kalerose). |  | 342 |
+| `validation_result` | text | official_catalog_price (harga valid dari katalog resmi Kalerose, dipakai sebagai sumber harga) atau no_catalog_price (harga 0 atau kosong di katalog). Nilai match, mismatch, not_in_pricelist, dst. hanya muncul bila ada pricelist terpisah. | official_catalog_price | 0 |
 | `internal_flags` | text | Penanda validasi internal (harga ganjil, pencilan, nama kembar harga beda), dipisah ';'. | price_outlier_for_type | 324 |
-| `action_needed` | text | Tindakan yang disarankan untuk baris ini. | Menunggu file pricelist | 0 |
+| `action_needed` | text | Tindakan yang disarankan untuk baris ini. | Harga di katalog 0 atau kosong; minta harga ke pemilik | 339 |
 
 ## collection_knowledge.csv
 
@@ -179,7 +179,7 @@ Kolom tabel products FE mana yang bisa diisi dari katalog. Dipakai oleh: FE (Web
 | `fe_column` | text | Nama kolom di tabel FE. | id | 0 |
 | `fe_type` | text | Tipe/keterangan kolom menurut Database_Calerose.pdf. | VARCHAR(50), format prod-xxx (nanoid) | 0 |
 | `our_source` | text | Kolom/dataset kita yang bisa mengisinya. | product_id (format KR-XXX-0000) | 0 |
-| `status` | text | ready, validated, pending_pricelist, needs_mapping, needs_upload, derived_unconfirmed, partial, not_in_catalog, system. | needs_mapping | 0 |
+| `status` | text | ready, needs_review, needs_mapping, needs_upload, derived_unconfirmed, partial, not_in_catalog, system. | needs_mapping | 0 |
 | `note` | text | Penjelasan dan tindak lanjut. | 342 produk punya product_id stabil. Format berbeda dari FE; sepakati apakah KR-. | 0 |
 
 ## product_id_registry.csv
@@ -202,10 +202,10 @@ Temuan dan pertanyaan yang belum terjawab. Dipakai oleh: Semua. Baris: 33.
 | `severity` | text | critical, high, medium, info. | high | 0 |
 | `category` | text | Kategori temuan (id, price, name, duplicate, image, category, knowledge, business_rule, schema, source). | price | 0 |
 | `item_ref` | text | product_id atau rule_id yang terdampak (kosong bila banyak baris). | KR-ART-0058 | 13 |
-| `description` | text | Isi temuan. | Pricelist terpisah belum tersedia: harga produk belum bisa divalidasi | 0 |
-| `evidence` | text | Bukti singkat. | 339 dari 342 produk berstatus pending_pricelist | 2 |
-| `question` | text | Pertanyaan yang perlu dijawab. | Apakah ada file pricelist untuk produk Fresh, Artificial, dan Special? Jika tida | 8 |
-| `ask_who` | text | owner, FE, team, atau none. | team | 0 |
+| `description` | text | Isi temuan. | Harga di katalog zero_in_source untuk 'Beauty Peach' (ARTIFICIAL hal 28) | 0 |
+| `evidence` | text | Bukti singkat. | price_raw tidak berformat harga; price_status=zero_in_source | 2 |
+| `question` | text | Pertanyaan yang perlu dijawab. | Berapa harga 'Beauty Peach'? Atau apakah produk ini tidak dijual / hanya contoh? | 10 |
+| `ask_who` | text | owner, FE, team, atau none. | owner | 0 |
 | `status` | text | open sampai dijawab (diubah manual). | open | 0 |
 
 ## qa_checks.csv

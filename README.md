@@ -1,5 +1,4 @@
 # Kalerose Catalog Data — Paket Handover
-
 Dibuat dari empat katalog PDF (Fresh Flower, Artificial Flower, Special Arrangements, Money Bouquet) 2026.
 
 ## Ringkasan
@@ -8,6 +7,19 @@ Dibuat dari empat katalog PDF (Fresh Flower, Artificial Flower, Special Arrangem
 - Status RAG produk: {"draft_pending_price_validation": 291, "needs_confirmation": 48, "no_price": 3}
 - Pertanyaan terbuka untuk owner/FE/tim: **25** (lihat `exception_report.csv`, kolom `ask_who`)
 - Semua produk berstatus approval `pending`: belum ada persetujuan pemilik bisnis.
+
+## Jalankan pipeline katalog
+Buka folder `Kalerose_Catalog_Extraction` di VS Code. Gunakan Python 3.12 dan terminal dari folder tersebut.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-catalog.txt
+```
+
+Untuk Windows PowerShell, gunakan `.\.venv\Scripts\Activate.ps1` untuk aktivasi. Pilih kernel `.venv` di VS Code, lalu jalankan notebook di folder `notebooks/` berurutan dari 01 sampai 08. Setiap notebook membaca hasil notebook sebelumnya dan bisa dijalankan dari root proyek maupun dari folder `notebooks/`.
+
+PDF sumber tidak dibundel. Letakkan salinan kerja yang berizin di `data/raw/` (empat katalog) dan `data/reference/` (`Database_Calerose.pdf`), lalu cocokkan hash SHA-256 dengan `outputs/reports/source_audit.csv`.
 
 ## File
 - `product_master.csv`: Product Master: satu baris per kandidat produk, ID stabil (dipakai: Transaksi, RAG, Website/API)

@@ -1,11 +1,11 @@
 ﻿severity,category,n
-high,price,4
+high,price,3
 high,schema,1
 info,business_rule,1
 info,category,1
 info,duplicate,2
 info,knowledge,1
-info,price,1
+info,price,2
 info,source,1
 medium,business_rule,4
 medium,category,1

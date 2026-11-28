@@ -1,343 +1,343 @@
 ﻿product_id,name_std,source_catalog,price_idr,pricelist_price_idr,price_diff,validation_result,internal_flags,action_needed
-KR-ART-0001,Pink Bloom,ARTIFICIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0002,Pink Grad,ARTIFICIAL,480000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0003,Pink Tulips,ARTIFICIAL,575000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0004,Pink Lily,ARTIFICIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0005,Pink Vibrant,ARTIFICIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0006,Grad Lily,ARTIFICIAL,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0007,Velvet Pink,ARTIFICIAL,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0008,Pink Delight,ARTIFICIAL,900000,,,pending_pricelist,price_outlier_for_type,Menunggu file pricelist
-KR-ART-0009,Pink Daydream,ARTIFICIAL,325000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0010,Sweet Pink,ARTIFICIAL,330000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0011,Rosy Romance,ARTIFICIAL,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0012,Pearl Garden,ARTIFICIAL,475000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0013,Sweet Blush,ARTIFICIAL,250000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0014,Pretty Pink,ARTIFICIAL,300000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0015,Petite Garden,ARTIFICIAL,200000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0016,Sweet Lily,ARTIFICIAL,275000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0017,Pink Muse,ARTIFICIAL,475000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0018,Morning Pink,ARTIFICIAL,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0019,Love In Bloom,ARTIFICIAL,420000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0020,White Blush,ARTIFICIAL,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0021,Midnight Blush,ARTIFICIAL,430000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0022,Pink Party,ARTIFICIAL,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0023,Lily Theory,ARTIFICIAL,975000,,,pending_pricelist,price_outlier_for_type,Menunggu file pricelist
-KR-ART-0024,Pearl Lily,ARTIFICIAL,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0025,Roselight,ARTIFICIAL,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0026,Blush Party,ARTIFICIAL,325000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0027,Rose Theory,ARTIFICIAL,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0028,Pretty Blush,ARTIFICIAL,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0029,Royal Purple,ARTIFICIAL,750000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0030,Dark Amethyst,ARTIFICIAL,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0031,Lavender Bloom,ARTIFICIAL,300000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0032,Violet Grace,ARTIFICIAL,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0033,Sweet Purple,ARTIFICIAL,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0034,Its Purple,ARTIFICIAL,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0035,Petite Purple,ARTIFICIAL,225000,,,pending_pricelist,same_name_different_price_in_catalog,Menunggu file pricelist
-KR-ART-0036,Snow Purple,ARTIFICIAL,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0037,Golden Purple,ARTIFICIAL,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0038,Pure Purple,ARTIFICIAL,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0039,Hola Purple,ARTIFICIAL,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0040,Petite Purple,ARTIFICIAL,285000,,,pending_pricelist,same_name_different_price_in_catalog,Menunggu file pricelist
-KR-ART-0041,Ruby Red,ARTIFICIAL,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0042,Red Romance,ARTIFICIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0043,Red Grad,ARTIFICIAL,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0044,Midnight Pearl,ARTIFICIAL,650000,,,pending_pricelist,same_name_different_price_in_catalog,Menunggu file pricelist
-KR-ART-0045,Petite Red,ARTIFICIAL,200000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0046,Noir Romance,ARTIFICIAL,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0047,Sweet Red,ARTIFICIAL,475000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0048,Small Red,ARTIFICIAL,250000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0049,Golden Sunset,ARTIFICIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0050,Sun Garden,ARTIFICIAL,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0051,Golden Whisper,ARTIFICIAL,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0052,Gentle Garden,ARTIFICIAL,575000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0053,Peach Garden,ARTIFICIAL,675000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0054,Pure Bloom,ARTIFICIAL,600000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0055,Peach Party,ARTIFICIAL,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0056,Pure Bliss,ARTIFICIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0057,Peach Parade,ARTIFICIAL,500000,,,pending_pricelist,,Menunggu file pricelist
+KR-ART-0001,Pink Bloom,ARTIFICIAL,450000,,,official_catalog_price,,
+KR-ART-0002,Pink Grad,ARTIFICIAL,480000,,,official_catalog_price,,
+KR-ART-0003,Pink Tulips,ARTIFICIAL,575000,,,official_catalog_price,,
+KR-ART-0004,Pink Lily,ARTIFICIAL,450000,,,official_catalog_price,,
+KR-ART-0005,Pink Vibrant,ARTIFICIAL,450000,,,official_catalog_price,,
+KR-ART-0006,Grad Lily,ARTIFICIAL,550000,,,official_catalog_price,,
+KR-ART-0007,Velvet Pink,ARTIFICIAL,350000,,,official_catalog_price,,
+KR-ART-0008,Pink Delight,ARTIFICIAL,900000,,,official_catalog_price,price_outlier_for_type,
+KR-ART-0009,Pink Daydream,ARTIFICIAL,325000,,,official_catalog_price,,
+KR-ART-0010,Sweet Pink,ARTIFICIAL,330000,,,official_catalog_price,,
+KR-ART-0011,Rosy Romance,ARTIFICIAL,350000,,,official_catalog_price,,
+KR-ART-0012,Pearl Garden,ARTIFICIAL,475000,,,official_catalog_price,,
+KR-ART-0013,Sweet Blush,ARTIFICIAL,250000,,,official_catalog_price,,
+KR-ART-0014,Pretty Pink,ARTIFICIAL,300000,,,official_catalog_price,,
+KR-ART-0015,Petite Garden,ARTIFICIAL,200000,,,official_catalog_price,,
+KR-ART-0016,Sweet Lily,ARTIFICIAL,275000,,,official_catalog_price,,
+KR-ART-0017,Pink Muse,ARTIFICIAL,475000,,,official_catalog_price,,
+KR-ART-0018,Morning Pink,ARTIFICIAL,650000,,,official_catalog_price,,
+KR-ART-0019,Love In Bloom,ARTIFICIAL,420000,,,official_catalog_price,,
+KR-ART-0020,White Blush,ARTIFICIAL,500000,,,official_catalog_price,,
+KR-ART-0021,Midnight Blush,ARTIFICIAL,430000,,,official_catalog_price,,
+KR-ART-0022,Pink Party,ARTIFICIAL,500000,,,official_catalog_price,,
+KR-ART-0023,Lily Theory,ARTIFICIAL,975000,,,official_catalog_price,price_outlier_for_type,
+KR-ART-0024,Pearl Lily,ARTIFICIAL,550000,,,official_catalog_price,,
+KR-ART-0025,Roselight,ARTIFICIAL,350000,,,official_catalog_price,,
+KR-ART-0026,Blush Party,ARTIFICIAL,325000,,,official_catalog_price,,
+KR-ART-0027,Rose Theory,ARTIFICIAL,400000,,,official_catalog_price,,
+KR-ART-0028,Pretty Blush,ARTIFICIAL,350000,,,official_catalog_price,,
+KR-ART-0029,Royal Purple,ARTIFICIAL,750000,,,official_catalog_price,,
+KR-ART-0030,Dark Amethyst,ARTIFICIAL,500000,,,official_catalog_price,,
+KR-ART-0031,Lavender Bloom,ARTIFICIAL,300000,,,official_catalog_price,,
+KR-ART-0032,Violet Grace,ARTIFICIAL,350000,,,official_catalog_price,,
+KR-ART-0033,Sweet Purple,ARTIFICIAL,350000,,,official_catalog_price,,
+KR-ART-0034,Its Purple,ARTIFICIAL,350000,,,official_catalog_price,,
+KR-ART-0035,Petite Purple,ARTIFICIAL,225000,,,official_catalog_price,same_name_different_price_in_catalog,
+KR-ART-0036,Snow Purple,ARTIFICIAL,350000,,,official_catalog_price,,
+KR-ART-0037,Golden Purple,ARTIFICIAL,550000,,,official_catalog_price,,
+KR-ART-0038,Pure Purple,ARTIFICIAL,400000,,,official_catalog_price,,
+KR-ART-0039,Hola Purple,ARTIFICIAL,550000,,,official_catalog_price,,
+KR-ART-0040,Petite Purple,ARTIFICIAL,285000,,,official_catalog_price,same_name_different_price_in_catalog,
+KR-ART-0041,Ruby Red,ARTIFICIAL,650000,,,official_catalog_price,,
+KR-ART-0042,Red Romance,ARTIFICIAL,450000,,,official_catalog_price,,
+KR-ART-0043,Red Grad,ARTIFICIAL,400000,,,official_catalog_price,,
+KR-ART-0044,Midnight Pearl,ARTIFICIAL,650000,,,official_catalog_price,same_name_different_price_in_catalog,
+KR-ART-0045,Petite Red,ARTIFICIAL,200000,,,official_catalog_price,,
+KR-ART-0046,Noir Romance,ARTIFICIAL,350000,,,official_catalog_price,,
+KR-ART-0047,Sweet Red,ARTIFICIAL,475000,,,official_catalog_price,,
+KR-ART-0048,Small Red,ARTIFICIAL,250000,,,official_catalog_price,,
+KR-ART-0049,Golden Sunset,ARTIFICIAL,450000,,,official_catalog_price,,
+KR-ART-0050,Sun Garden,ARTIFICIAL,650000,,,official_catalog_price,,
+KR-ART-0051,Golden Whisper,ARTIFICIAL,550000,,,official_catalog_price,,
+KR-ART-0052,Gentle Garden,ARTIFICIAL,575000,,,official_catalog_price,,
+KR-ART-0053,Peach Garden,ARTIFICIAL,675000,,,official_catalog_price,,
+KR-ART-0054,Pure Bloom,ARTIFICIAL,600000,,,official_catalog_price,,
+KR-ART-0055,Peach Party,ARTIFICIAL,650000,,,official_catalog_price,,
+KR-ART-0056,Pure Bliss,ARTIFICIAL,450000,,,official_catalog_price,,
+KR-ART-0057,Peach Parade,ARTIFICIAL,500000,,,official_catalog_price,,
 KR-ART-0058,Beauty Peach,ARTIFICIAL,,,,no_catalog_price,price_zero_in_source,Harga di katalog 0 atau kosong; minta harga ke pemilik
-KR-ART-0059,Peach Sunset,ARTIFICIAL,600000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0060,Petite Peach,ARTIFICIAL,200000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0061,Pure Blue,ARTIFICIAL,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0062,Midnight Blue,ARTIFICIAL,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0063,Sky Blue,ARTIFICIAL,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0064,Sunset Sky,ARTIFICIAL,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0065,Midnight Sky,ARTIFICIAL,600000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0066,Blue Grad,ARTIFICIAL,650000,,,pending_pricelist,same_name_different_price_in_catalog,Menunggu file pricelist
-KR-ART-0067,Dark Sea,ARTIFICIAL,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0068,Deep Sea,ARTIFICIAL,300000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0069,Blue Breeze,ARTIFICIAL,425000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0070,Misty Sky,ARTIFICIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0071,Joyful Blue,ARTIFICIAL,300000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0072,Blue Grad,ARTIFICIAL,350000,,,pending_pricelist,same_name_different_price_in_catalog,Menunggu file pricelist
-KR-ART-0073,Blue Valley,ARTIFICIAL,325000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0074,Sky Bloom,ARTIFICIAL,325000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0075,Petite Blue,ARTIFICIAL,200000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0076,Deep Blue,ARTIFICIAL,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0077,Blooming Earth,ARTIFICIAL,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0078,Wild Garden,ARTIFICIAL,200000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0079,Moss Green,ARTIFICIAL,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0080,Sky Blush,ARTIFICIAL,425000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0081,Midnight Pearl,ARTIFICIAL,400000,,,pending_pricelist,same_name_different_price_in_catalog,Menunggu file pricelist
-KR-ART-0082,Dried Grad,ARTIFICIAL,375000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0083,Sage Green,ARTIFICIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0084,Green Garden,ARTIFICIAL,375000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0085,Blush Meadow,ARTIFICIAL,300000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0086,Morning Garden,ARTIFICIAL,300000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0087,Sky Meadow,ARTIFICIAL,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0088,Ivory Field,ARTIFICIAL,300000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0089,Golden Field,ARTIFICIAL,850000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0090,Morning Sky,ARTIFICIAL,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0091,Soft Sunshine,ARTIFICIAL,475000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0092,Yellow Parade,ARTIFICIAL,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0093,Garden Blend,ARTIFICIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0094,Playful Garden,ARTIFICIAL,475000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0095,Blooming Field,ARTIFICIAL,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0096,Garden Bloom,ARTIFICIAL,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0097,Thumbelina A,ARTIFICIAL,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0098,Thumbelina B,ARTIFICIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0099,Korean Tumbhelina,ARTIFICIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-ART-0100,Thumbelina C,ARTIFICIAL,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0001,Starry Night,FRESH,950000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0002,Twilight Lily,FRESH,1000000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0003,Fanta Lily,FRESH,850000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0004,Blush Lily,FRESH,800000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0005,Scarlet Lily,FRESH,800000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0006,Lily Whisper,FRESH,850000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0007,Ruby Romance,FRESH,950000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0008,Garden Lily,FRESH,800000,,,pending_pricelist,same_name_different_price_in_catalog,Menunggu file pricelist
-KR-FRE-0009,Cotton Candy,FRESH,950000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0010,Midnight Lily,FRESH,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0011,Pink Garden,FRESH,435000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0012,Crimson Lily,FRESH,1400000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0013,Garden Lily,FRESH,1200000,,,pending_pricelist,same_name_different_price_in_catalog,Menunggu file pricelist
-KR-FRE-0014,Baby Lily,FRESH,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0015,Petite Lily,FRESH,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0016,Soft Lily,FRESH,1000000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0017,Morning Field,FRESH,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0018,Golden Sun,FRESH,200000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0019,Yellow Hour,FRESH,700000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0020,Scarlet Sun,FRESH,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0021,Sunday Paper,FRESH,300000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0022,Sun Garden,FRESH,1000000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0023,Sunset Garden,FRESH,250000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0024,Sunny Day,FRESH,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0025,Red Tulips,FRESH,1500000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0026,Tulip Serenade,FRESH,1200000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0027,Golden Tulip,FRESH,800000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0028,Pink Tulip,FRESH,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0029,Sun Tulip,FRESH,1500000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0030,Rustic Tulip,FRESH,1000000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0031,White Tulip,FRESH,1200000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0032,White Haven,FRESH,850000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0033,Warm Breathe,FRESH,900000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0034,Joyful Garden,FRESH,600000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0035,Rustic Garden,FRESH,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0036,Posy,FRESH,570000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0037,Blush Garden,FRESH,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0038,Berry Bloom,FRESH,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0039,Soft Sunshine,FRESH,480000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0040,Spring Tulip,FRESH,900000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0041,Cherry Garden,FRESH,1200000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0042,Peach Sorbet,FRESH,250000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0043,Milea,FRESH,850000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0044,Sweet Lily,FRESH,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0045,Sweet Thumbelina,FRESH,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0046,Fairy Garden,FRESH,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0047,Fairy Bloom,FRESH,1100000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0048,Garden Parade,FRESH,900000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0049,Joyful Parade,FRESH,275000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0050,Vibrant Bloom,FRESH,950000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0051,Color Party,FRESH,325000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0052,Thumbelina,FRESH,1000000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0053,Blushing,FRESH,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0054,Bloom Burst,FRESH,1250000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0055,Sunshine Mix,FRESH,600000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0056,Blossom,FRESH,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0057,Simple Lilac,FRESH,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0058,Tale,FRESH,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0059,Royal Orchid,FRESH,1300000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0060,Sweet Orchid,FRESH,1000000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0061,Blush Lilac,FRESH,700000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0062,Sweet Purple,FRESH,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0063,Lilac Breeze,FRESH,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0064,Violet Garden,FRESH,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0065,Deep Purple,FRESH,250000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0066,White Purple,FRESH,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0067,Velvet Blooms,FRESH,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0068,Dreamy Lilac,FRESH,600000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0069,Sea Garden,FRESH,700000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0070,Midnight Parade,FRESH,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0071,Blue Poem,FRESH,900000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0072,Light Blue,FRESH,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0073,Sky Garden,FRESH,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0074,Sweet Blue,FRESH,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0075,Cloud Nine,FRESH,1000000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0076,Blue Mist,FRESH,1000000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0077,Soft Blue,FRESH,475000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0078,It's Blue,FRESH,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0079,Pearl Blue,FRESH,800000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0080,Snow Blue,FRESH,250000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0081,Sweet Tulip,FRESH,750000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0082,Nature Whisper,FRESH,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0083,Silver Ivory,FRESH,950000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0084,Royal Ivory,FRESH,1000000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0085,Small Ivory,FRESH,200000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0086,White Daisy,FRESH,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0087,Rosy White,FRESH,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0088,Ivory,FRESH,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0089,White Garden,FRESH,300000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0090,Butter Cloud,FRESH,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0091,White Romance,FRESH,700000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0092,Rose White,FRESH,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0093,Pink Lily,FRESH,1400000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0094,Pink Majesty,FRESH,2000000,,,pending_pricelist,price_outlier_for_type,Menunggu file pricelist
-KR-FRE-0095,Pink Daydream,FRESH,700000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0096,Pink Parade,FRESH,425000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0097,Pink Delight,FRESH,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0098,Pink Grace,FRESH,375000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0099,Pink Romance,FRESH,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0100,Gentle Peach,FRESH,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0101,Bloom In Pink,FRESH,250000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0102,Cotton Blush,FRESH,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0103,Pink Petals,FRESH,225000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0104,Baby Pink,FRESH,275000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0105,Fanta Bloom,FRESH,1100000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0106,Rosy Pink,FRESH,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0107,Peachy Pink,FRESH,1700000,,,pending_pricelist,price_outlier_for_type,Menunggu file pricelist
-KR-FRE-0108,Sweet Pink,FRESH,900000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0109,Rachel,FRESH,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0110,Eternal,FRESH,250000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0111,Forever Bloom,FRESH,850000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0112,Velvet Petals,FRESH,600000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0113,Rosy Dream,FRESH,950000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0114,Joyful,FRESH,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0115,Bright Garden,FRESH,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0116,Fleur,FRESH,250000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0117,Peach Tulip,FRESH,600000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0118,Soft Peach,FRESH,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0119,Apricot Bloom,FRESH,250000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0120,Luxe,FRESH,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0121,Peach Bloom,FRESH,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0122,Peach Delight,FRESH,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0123,Peach Blush,FRESH,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0124,Golden Blue,FRESH,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0125,Scarlet Garden,FRESH,1400000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0126,Rosea,FRESH,425000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0127,Ruby Sunset,FRESH,850000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0128,Red Rosea,FRESH,250000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0129,Midnight Garden,FRESH,600000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0130,Red Blister,FRESH,800000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0131,Dark Romance,FRESH,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0132,Red Roses,FRESH,1350000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0133,Love Rose,FRESH,1000000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0134,Thumbelina Red,FRESH,700000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0135,Rosea B,FRESH,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0136,Rosea C,FRESH,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0137,Rosea Bloom,FRESH,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0138,Pink Rosea,FRESH,1200000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0139,Rocea,FRESH,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0140,Bloom Rose,FRESH,700000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0141,Nature Lily,FRESH,1000000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0142,Forest Bloom,FRESH,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0143,Limey,FRESH,900000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0144,Kalila,FRESH,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0145,Green Blush,FRESH,250000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0146,Green Whisper,FRESH,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0147,Kayana,FRESH,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0148,Kaluna,FRESH,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0149,Yellower,FRESH,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0150,Blooming Yellow,FRESH,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0151,Sweet Tulips,FRESH,1000000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0152,Blushing Yellow,FRESH,350000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0153,Rose Yellow,FRESH,1050000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0154,Blush In Yellow,FRESH,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0155,Morning Sun,FRESH,600000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0156,Sunny Gerbera,FRESH,300000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0157,Brizze,FRESH,200000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0158,Angela,FRESH,200000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0159,Petal,FRESH,200000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0160,Moonsky,FRESH,225000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0161,Moven,FRESH,185000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0162,Brizla,FRESH,225000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0163,Cherry,FRESH,195000,,,pending_pricelist,,Menunggu file pricelist
-KR-FRE-0164,Skyblu,FRESH,200000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0001,Crimson Royale,SPECIAL,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0002,Red Garden,SPECIAL,1100000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0003,Midnight Red,SPECIAL,1000000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0004,Red Heart,SPECIAL,950000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0005,Red Cloud,SPECIAL,775000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0006,Royal Red,SPECIAL,950000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0007,True Red,SPECIAL,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0008,Romance Red,SPECIAL,750000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0009,Pink Romance,SPECIAL,1150000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0010,Orchid Pink,SPECIAL,1100000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0011,White Orchid,SPECIAL,1200000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0012,Lily Bloom,SPECIAL,850000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0013,Fanta Pink,SPECIAL,875000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0014,Pink Garden,SPECIAL,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0015,Lily Garden,SPECIAL,850000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0016,Deep Pink,SPECIAL,800000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0017,Bloom Parade,SPECIAL,900000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0018,Purple Heart,SPECIAL,750000,,,pending_pricelist,,Menunggu file pricelist
+KR-ART-0059,Peach Sunset,ARTIFICIAL,600000,,,official_catalog_price,,
+KR-ART-0060,Petite Peach,ARTIFICIAL,200000,,,official_catalog_price,,
+KR-ART-0061,Pure Blue,ARTIFICIAL,500000,,,official_catalog_price,,
+KR-ART-0062,Midnight Blue,ARTIFICIAL,500000,,,official_catalog_price,,
+KR-ART-0063,Sky Blue,ARTIFICIAL,650000,,,official_catalog_price,,
+KR-ART-0064,Sunset Sky,ARTIFICIAL,550000,,,official_catalog_price,,
+KR-ART-0065,Midnight Sky,ARTIFICIAL,600000,,,official_catalog_price,,
+KR-ART-0066,Blue Grad,ARTIFICIAL,650000,,,official_catalog_price,same_name_different_price_in_catalog,
+KR-ART-0067,Dark Sea,ARTIFICIAL,350000,,,official_catalog_price,,
+KR-ART-0068,Deep Sea,ARTIFICIAL,300000,,,official_catalog_price,,
+KR-ART-0069,Blue Breeze,ARTIFICIAL,425000,,,official_catalog_price,,
+KR-ART-0070,Misty Sky,ARTIFICIAL,450000,,,official_catalog_price,,
+KR-ART-0071,Joyful Blue,ARTIFICIAL,300000,,,official_catalog_price,,
+KR-ART-0072,Blue Grad,ARTIFICIAL,350000,,,official_catalog_price,same_name_different_price_in_catalog,
+KR-ART-0073,Blue Valley,ARTIFICIAL,325000,,,official_catalog_price,,
+KR-ART-0074,Sky Bloom,ARTIFICIAL,325000,,,official_catalog_price,,
+KR-ART-0075,Petite Blue,ARTIFICIAL,200000,,,official_catalog_price,,
+KR-ART-0076,Deep Blue,ARTIFICIAL,350000,,,official_catalog_price,,
+KR-ART-0077,Blooming Earth,ARTIFICIAL,500000,,,official_catalog_price,,
+KR-ART-0078,Wild Garden,ARTIFICIAL,200000,,,official_catalog_price,,
+KR-ART-0079,Moss Green,ARTIFICIAL,400000,,,official_catalog_price,,
+KR-ART-0080,Sky Blush,ARTIFICIAL,425000,,,official_catalog_price,,
+KR-ART-0081,Midnight Pearl,ARTIFICIAL,400000,,,official_catalog_price,same_name_different_price_in_catalog,
+KR-ART-0082,Dried Grad,ARTIFICIAL,375000,,,official_catalog_price,,
+KR-ART-0083,Sage Green,ARTIFICIAL,450000,,,official_catalog_price,,
+KR-ART-0084,Green Garden,ARTIFICIAL,375000,,,official_catalog_price,,
+KR-ART-0085,Blush Meadow,ARTIFICIAL,300000,,,official_catalog_price,,
+KR-ART-0086,Morning Garden,ARTIFICIAL,300000,,,official_catalog_price,,
+KR-ART-0087,Sky Meadow,ARTIFICIAL,350000,,,official_catalog_price,,
+KR-ART-0088,Ivory Field,ARTIFICIAL,300000,,,official_catalog_price,,
+KR-ART-0089,Golden Field,ARTIFICIAL,850000,,,official_catalog_price,,
+KR-ART-0090,Morning Sky,ARTIFICIAL,650000,,,official_catalog_price,,
+KR-ART-0091,Soft Sunshine,ARTIFICIAL,475000,,,official_catalog_price,,
+KR-ART-0092,Yellow Parade,ARTIFICIAL,400000,,,official_catalog_price,,
+KR-ART-0093,Garden Blend,ARTIFICIAL,450000,,,official_catalog_price,,
+KR-ART-0094,Playful Garden,ARTIFICIAL,475000,,,official_catalog_price,,
+KR-ART-0095,Blooming Field,ARTIFICIAL,350000,,,official_catalog_price,,
+KR-ART-0096,Garden Bloom,ARTIFICIAL,650000,,,official_catalog_price,,
+KR-ART-0097,Thumbelina A,ARTIFICIAL,400000,,,official_catalog_price,,
+KR-ART-0098,Thumbelina B,ARTIFICIAL,450000,,,official_catalog_price,,
+KR-ART-0099,Korean Tumbhelina,ARTIFICIAL,450000,,,official_catalog_price,,
+KR-ART-0100,Thumbelina C,ARTIFICIAL,550000,,,official_catalog_price,,
+KR-FRE-0001,Starry Night,FRESH,950000,,,official_catalog_price,,
+KR-FRE-0002,Twilight Lily,FRESH,1000000,,,official_catalog_price,,
+KR-FRE-0003,Fanta Lily,FRESH,850000,,,official_catalog_price,,
+KR-FRE-0004,Blush Lily,FRESH,800000,,,official_catalog_price,,
+KR-FRE-0005,Scarlet Lily,FRESH,800000,,,official_catalog_price,,
+KR-FRE-0006,Lily Whisper,FRESH,850000,,,official_catalog_price,,
+KR-FRE-0007,Ruby Romance,FRESH,950000,,,official_catalog_price,,
+KR-FRE-0008,Garden Lily,FRESH,800000,,,official_catalog_price,same_name_different_price_in_catalog,
+KR-FRE-0009,Cotton Candy,FRESH,950000,,,official_catalog_price,,
+KR-FRE-0010,Midnight Lily,FRESH,450000,,,official_catalog_price,,
+KR-FRE-0011,Pink Garden,FRESH,435000,,,official_catalog_price,,
+KR-FRE-0012,Crimson Lily,FRESH,1400000,,,official_catalog_price,,
+KR-FRE-0013,Garden Lily,FRESH,1200000,,,official_catalog_price,same_name_different_price_in_catalog,
+KR-FRE-0014,Baby Lily,FRESH,650000,,,official_catalog_price,,
+KR-FRE-0015,Petite Lily,FRESH,450000,,,official_catalog_price,,
+KR-FRE-0016,Soft Lily,FRESH,1000000,,,official_catalog_price,,
+KR-FRE-0017,Morning Field,FRESH,650000,,,official_catalog_price,,
+KR-FRE-0018,Golden Sun,FRESH,200000,,,official_catalog_price,,
+KR-FRE-0019,Yellow Hour,FRESH,700000,,,official_catalog_price,,
+KR-FRE-0020,Scarlet Sun,FRESH,550000,,,official_catalog_price,,
+KR-FRE-0021,Sunday Paper,FRESH,300000,,,official_catalog_price,,
+KR-FRE-0022,Sun Garden,FRESH,1000000,,,official_catalog_price,,
+KR-FRE-0023,Sunset Garden,FRESH,250000,,,official_catalog_price,,
+KR-FRE-0024,Sunny Day,FRESH,500000,,,official_catalog_price,,
+KR-FRE-0025,Red Tulips,FRESH,1500000,,,official_catalog_price,,
+KR-FRE-0026,Tulip Serenade,FRESH,1200000,,,official_catalog_price,,
+KR-FRE-0027,Golden Tulip,FRESH,800000,,,official_catalog_price,,
+KR-FRE-0028,Pink Tulip,FRESH,550000,,,official_catalog_price,,
+KR-FRE-0029,Sun Tulip,FRESH,1500000,,,official_catalog_price,,
+KR-FRE-0030,Rustic Tulip,FRESH,1000000,,,official_catalog_price,,
+KR-FRE-0031,White Tulip,FRESH,1200000,,,official_catalog_price,,
+KR-FRE-0032,White Haven,FRESH,850000,,,official_catalog_price,,
+KR-FRE-0033,Warm Breathe,FRESH,900000,,,official_catalog_price,,
+KR-FRE-0034,Joyful Garden,FRESH,600000,,,official_catalog_price,,
+KR-FRE-0035,Rustic Garden,FRESH,650000,,,official_catalog_price,,
+KR-FRE-0036,Posy,FRESH,570000,,,official_catalog_price,,
+KR-FRE-0037,Blush Garden,FRESH,500000,,,official_catalog_price,,
+KR-FRE-0038,Berry Bloom,FRESH,450000,,,official_catalog_price,,
+KR-FRE-0039,Soft Sunshine,FRESH,480000,,,official_catalog_price,,
+KR-FRE-0040,Spring Tulip,FRESH,900000,,,official_catalog_price,,
+KR-FRE-0041,Cherry Garden,FRESH,1200000,,,official_catalog_price,,
+KR-FRE-0042,Peach Sorbet,FRESH,250000,,,official_catalog_price,,
+KR-FRE-0043,Milea,FRESH,850000,,,official_catalog_price,,
+KR-FRE-0044,Sweet Lily,FRESH,550000,,,official_catalog_price,,
+KR-FRE-0045,Sweet Thumbelina,FRESH,650000,,,official_catalog_price,,
+KR-FRE-0046,Fairy Garden,FRESH,650000,,,official_catalog_price,,
+KR-FRE-0047,Fairy Bloom,FRESH,1100000,,,official_catalog_price,,
+KR-FRE-0048,Garden Parade,FRESH,900000,,,official_catalog_price,,
+KR-FRE-0049,Joyful Parade,FRESH,275000,,,official_catalog_price,,
+KR-FRE-0050,Vibrant Bloom,FRESH,950000,,,official_catalog_price,,
+KR-FRE-0051,Color Party,FRESH,325000,,,official_catalog_price,,
+KR-FRE-0052,Thumbelina,FRESH,1000000,,,official_catalog_price,,
+KR-FRE-0053,Blushing,FRESH,400000,,,official_catalog_price,,
+KR-FRE-0054,Bloom Burst,FRESH,1250000,,,official_catalog_price,,
+KR-FRE-0055,Sunshine Mix,FRESH,600000,,,official_catalog_price,,
+KR-FRE-0056,Blossom,FRESH,550000,,,official_catalog_price,,
+KR-FRE-0057,Simple Lilac,FRESH,650000,,,official_catalog_price,,
+KR-FRE-0058,Tale,FRESH,400000,,,official_catalog_price,,
+KR-FRE-0059,Royal Orchid,FRESH,1300000,,,official_catalog_price,,
+KR-FRE-0060,Sweet Orchid,FRESH,1000000,,,official_catalog_price,,
+KR-FRE-0061,Blush Lilac,FRESH,700000,,,official_catalog_price,,
+KR-FRE-0062,Sweet Purple,FRESH,550000,,,official_catalog_price,,
+KR-FRE-0063,Lilac Breeze,FRESH,400000,,,official_catalog_price,,
+KR-FRE-0064,Violet Garden,FRESH,450000,,,official_catalog_price,,
+KR-FRE-0065,Deep Purple,FRESH,250000,,,official_catalog_price,,
+KR-FRE-0066,White Purple,FRESH,550000,,,official_catalog_price,,
+KR-FRE-0067,Velvet Blooms,FRESH,400000,,,official_catalog_price,,
+KR-FRE-0068,Dreamy Lilac,FRESH,600000,,,official_catalog_price,,
+KR-FRE-0069,Sea Garden,FRESH,700000,,,official_catalog_price,,
+KR-FRE-0070,Midnight Parade,FRESH,550000,,,official_catalog_price,,
+KR-FRE-0071,Blue Poem,FRESH,900000,,,official_catalog_price,,
+KR-FRE-0072,Light Blue,FRESH,650000,,,official_catalog_price,,
+KR-FRE-0073,Sky Garden,FRESH,500000,,,official_catalog_price,,
+KR-FRE-0074,Sweet Blue,FRESH,450000,,,official_catalog_price,,
+KR-FRE-0075,Cloud Nine,FRESH,1000000,,,official_catalog_price,,
+KR-FRE-0076,Blue Mist,FRESH,1000000,,,official_catalog_price,,
+KR-FRE-0077,Soft Blue,FRESH,475000,,,official_catalog_price,,
+KR-FRE-0078,It's Blue,FRESH,550000,,,official_catalog_price,,
+KR-FRE-0079,Pearl Blue,FRESH,800000,,,official_catalog_price,,
+KR-FRE-0080,Snow Blue,FRESH,250000,,,official_catalog_price,,
+KR-FRE-0081,Sweet Tulip,FRESH,750000,,,official_catalog_price,,
+KR-FRE-0082,Nature Whisper,FRESH,650000,,,official_catalog_price,,
+KR-FRE-0083,Silver Ivory,FRESH,950000,,,official_catalog_price,,
+KR-FRE-0084,Royal Ivory,FRESH,1000000,,,official_catalog_price,,
+KR-FRE-0085,Small Ivory,FRESH,200000,,,official_catalog_price,,
+KR-FRE-0086,White Daisy,FRESH,500000,,,official_catalog_price,,
+KR-FRE-0087,Rosy White,FRESH,500000,,,official_catalog_price,,
+KR-FRE-0088,Ivory,FRESH,400000,,,official_catalog_price,,
+KR-FRE-0089,White Garden,FRESH,300000,,,official_catalog_price,,
+KR-FRE-0090,Butter Cloud,FRESH,550000,,,official_catalog_price,,
+KR-FRE-0091,White Romance,FRESH,700000,,,official_catalog_price,,
+KR-FRE-0092,Rose White,FRESH,450000,,,official_catalog_price,,
+KR-FRE-0093,Pink Lily,FRESH,1400000,,,official_catalog_price,,
+KR-FRE-0094,Pink Majesty,FRESH,2000000,,,official_catalog_price,price_outlier_for_type,
+KR-FRE-0095,Pink Daydream,FRESH,700000,,,official_catalog_price,,
+KR-FRE-0096,Pink Parade,FRESH,425000,,,official_catalog_price,,
+KR-FRE-0097,Pink Delight,FRESH,450000,,,official_catalog_price,,
+KR-FRE-0098,Pink Grace,FRESH,375000,,,official_catalog_price,,
+KR-FRE-0099,Pink Romance,FRESH,450000,,,official_catalog_price,,
+KR-FRE-0100,Gentle Peach,FRESH,450000,,,official_catalog_price,,
+KR-FRE-0101,Bloom In Pink,FRESH,250000,,,official_catalog_price,,
+KR-FRE-0102,Cotton Blush,FRESH,350000,,,official_catalog_price,,
+KR-FRE-0103,Pink Petals,FRESH,225000,,,official_catalog_price,,
+KR-FRE-0104,Baby Pink,FRESH,275000,,,official_catalog_price,,
+KR-FRE-0105,Fanta Bloom,FRESH,1100000,,,official_catalog_price,,
+KR-FRE-0106,Rosy Pink,FRESH,450000,,,official_catalog_price,,
+KR-FRE-0107,Peachy Pink,FRESH,1700000,,,official_catalog_price,price_outlier_for_type,
+KR-FRE-0108,Sweet Pink,FRESH,900000,,,official_catalog_price,,
+KR-FRE-0109,Rachel,FRESH,400000,,,official_catalog_price,,
+KR-FRE-0110,Eternal,FRESH,250000,,,official_catalog_price,,
+KR-FRE-0111,Forever Bloom,FRESH,850000,,,official_catalog_price,,
+KR-FRE-0112,Velvet Petals,FRESH,600000,,,official_catalog_price,,
+KR-FRE-0113,Rosy Dream,FRESH,950000,,,official_catalog_price,,
+KR-FRE-0114,Joyful,FRESH,650000,,,official_catalog_price,,
+KR-FRE-0115,Bright Garden,FRESH,450000,,,official_catalog_price,,
+KR-FRE-0116,Fleur,FRESH,250000,,,official_catalog_price,,
+KR-FRE-0117,Peach Tulip,FRESH,600000,,,official_catalog_price,,
+KR-FRE-0118,Soft Peach,FRESH,650000,,,official_catalog_price,,
+KR-FRE-0119,Apricot Bloom,FRESH,250000,,,official_catalog_price,,
+KR-FRE-0120,Luxe,FRESH,350000,,,official_catalog_price,,
+KR-FRE-0121,Peach Bloom,FRESH,350000,,,official_catalog_price,,
+KR-FRE-0122,Peach Delight,FRESH,550000,,,official_catalog_price,,
+KR-FRE-0123,Peach Blush,FRESH,450000,,,official_catalog_price,,
+KR-FRE-0124,Golden Blue,FRESH,500000,,,official_catalog_price,,
+KR-FRE-0125,Scarlet Garden,FRESH,1400000,,,official_catalog_price,,
+KR-FRE-0126,Rosea,FRESH,425000,,,official_catalog_price,,
+KR-FRE-0127,Ruby Sunset,FRESH,850000,,,official_catalog_price,,
+KR-FRE-0128,Red Rosea,FRESH,250000,,,official_catalog_price,,
+KR-FRE-0129,Midnight Garden,FRESH,600000,,,official_catalog_price,,
+KR-FRE-0130,Red Blister,FRESH,800000,,,official_catalog_price,,
+KR-FRE-0131,Dark Romance,FRESH,500000,,,official_catalog_price,,
+KR-FRE-0132,Red Roses,FRESH,1350000,,,official_catalog_price,,
+KR-FRE-0133,Love Rose,FRESH,1000000,,,official_catalog_price,,
+KR-FRE-0134,Thumbelina Red,FRESH,700000,,,official_catalog_price,,
+KR-FRE-0135,Rosea B,FRESH,550000,,,official_catalog_price,,
+KR-FRE-0136,Rosea C,FRESH,400000,,,official_catalog_price,,
+KR-FRE-0137,Rosea Bloom,FRESH,350000,,,official_catalog_price,,
+KR-FRE-0138,Pink Rosea,FRESH,1200000,,,official_catalog_price,,
+KR-FRE-0139,Rocea,FRESH,500000,,,official_catalog_price,,
+KR-FRE-0140,Bloom Rose,FRESH,700000,,,official_catalog_price,,
+KR-FRE-0141,Nature Lily,FRESH,1000000,,,official_catalog_price,,
+KR-FRE-0142,Forest Bloom,FRESH,500000,,,official_catalog_price,,
+KR-FRE-0143,Limey,FRESH,900000,,,official_catalog_price,,
+KR-FRE-0144,Kalila,FRESH,350000,,,official_catalog_price,,
+KR-FRE-0145,Green Blush,FRESH,250000,,,official_catalog_price,,
+KR-FRE-0146,Green Whisper,FRESH,400000,,,official_catalog_price,,
+KR-FRE-0147,Kayana,FRESH,400000,,,official_catalog_price,,
+KR-FRE-0148,Kaluna,FRESH,500000,,,official_catalog_price,,
+KR-FRE-0149,Yellower,FRESH,500000,,,official_catalog_price,,
+KR-FRE-0150,Blooming Yellow,FRESH,400000,,,official_catalog_price,,
+KR-FRE-0151,Sweet Tulips,FRESH,1000000,,,official_catalog_price,,
+KR-FRE-0152,Blushing Yellow,FRESH,350000,,,official_catalog_price,,
+KR-FRE-0153,Rose Yellow,FRESH,1050000,,,official_catalog_price,,
+KR-FRE-0154,Blush In Yellow,FRESH,650000,,,official_catalog_price,,
+KR-FRE-0155,Morning Sun,FRESH,600000,,,official_catalog_price,,
+KR-FRE-0156,Sunny Gerbera,FRESH,300000,,,official_catalog_price,,
+KR-FRE-0157,Brizze,FRESH,200000,,,official_catalog_price,,
+KR-FRE-0158,Angela,FRESH,200000,,,official_catalog_price,,
+KR-FRE-0159,Petal,FRESH,200000,,,official_catalog_price,,
+KR-FRE-0160,Moonsky,FRESH,225000,,,official_catalog_price,,
+KR-FRE-0161,Moven,FRESH,185000,,,official_catalog_price,,
+KR-FRE-0162,Brizla,FRESH,225000,,,official_catalog_price,,
+KR-FRE-0163,Cherry,FRESH,195000,,,official_catalog_price,,
+KR-FRE-0164,Skyblu,FRESH,200000,,,official_catalog_price,,
+KR-SPC-0001,Crimson Royale,SPECIAL,650000,,,official_catalog_price,,
+KR-SPC-0002,Red Garden,SPECIAL,1100000,,,official_catalog_price,,
+KR-SPC-0003,Midnight Red,SPECIAL,1000000,,,official_catalog_price,,
+KR-SPC-0004,Red Heart,SPECIAL,950000,,,official_catalog_price,,
+KR-SPC-0005,Red Cloud,SPECIAL,775000,,,official_catalog_price,,
+KR-SPC-0006,Royal Red,SPECIAL,950000,,,official_catalog_price,,
+KR-SPC-0007,True Red,SPECIAL,650000,,,official_catalog_price,,
+KR-SPC-0008,Romance Red,SPECIAL,750000,,,official_catalog_price,,
+KR-SPC-0009,Pink Romance,SPECIAL,1150000,,,official_catalog_price,,
+KR-SPC-0010,Orchid Pink,SPECIAL,1100000,,,official_catalog_price,,
+KR-SPC-0011,White Orchid,SPECIAL,1200000,,,official_catalog_price,,
+KR-SPC-0012,Lily Bloom,SPECIAL,850000,,,official_catalog_price,,
+KR-SPC-0013,Fanta Pink,SPECIAL,875000,,,official_catalog_price,,
+KR-SPC-0014,Pink Garden,SPECIAL,650000,,,official_catalog_price,,
+KR-SPC-0015,Lily Garden,SPECIAL,850000,,,official_catalog_price,,
+KR-SPC-0016,Deep Pink,SPECIAL,800000,,,official_catalog_price,,
+KR-SPC-0017,Bloom Parade,SPECIAL,900000,,,official_catalog_price,,
+KR-SPC-0018,Purple Heart,SPECIAL,750000,,,official_catalog_price,,
 KR-SPC-0019,True Pink,SPECIAL,,,,no_catalog_price,price_missing_in_source,Harga di katalog 0 atau kosong; minta harga ke pemilik
-KR-SPC-0020,Pink Lily,SPECIAL,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0021,Midnight Sun,SPECIAL,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0022,Golden Purple,SPECIAL,750000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0023,Light Honey,SPECIAL,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0024,Sunlit Blue,SPECIAL,900000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0025,Deep Soul,SPECIAL,900000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0026,Pure White,SPECIAL,1200000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0027,Bright Blue,SPECIAL,950000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0028,Royal White,SPECIAL,850000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0029,AR Royale,SPECIAL,850000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0030,AR Natural,SPECIAL,1100000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0031,AR Sunset,SPECIAL,850000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0032,AR Greenie,SPECIAL,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0033,AR Rustic,SPECIAL,1000000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0034,AR Pop Up Pink,SPECIAL,600000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0035,AR Sweet Pink,SPECIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0036,AR Orchid,SPECIAL,700000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0037,Orchid A,SPECIAL,750000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0038,Orchid B,SPECIAL,750000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0039,Single Orchid,SPECIAL,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0040,Orchid C,SPECIAL,1500000,,,pending_pricelist,price_outlier_for_type,Menunggu file pricelist
-KR-SPC-0041,Royal Pink,SPECIAL,950000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0042,Combi Royale,SPECIAL,3250000,,,pending_pricelist,price_outlier_for_type,Menunggu file pricelist
-KR-SPC-0043,Blooming Grace,SPECIAL,900000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0044,Blue Royale,SPECIAL,3500000,,,pending_pricelist,price_outlier_for_type,Menunggu file pricelist
-KR-SPC-0045,True Sunset,SPECIAL,900000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0046,Earthy Vas,SPECIAL,950000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0047,Bright Yellow,SPECIAL,1050000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0048,Green Garden,SPECIAL,700000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0049,Golden Sunset,SPECIAL,1400000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0050,Sweet Cloud,SPECIAL,750000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0051,Vibrant Vas,SPECIAL,800000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0052,White Lily,SPECIAL,900000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0053,Greenedy,SPECIAL,800000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0054,Morning Vas,SPECIAL,900000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0055,AR Earthy,SPECIAL,800000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0056,AR Blue,SPECIAL,750000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0057,AR Yellow Pop,SPECIAL,750000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0058,AR Golden,SPECIAL,850000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0059,Teddy Bag Pink,SPECIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0060,Teddy Bag Fresh,SPECIAL,500000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0061,Bag Pink,SPECIAL,400000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0062,Teddy Bag B,SPECIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0063,Bag With Cake,SPECIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0064,V. Strawberry,SPECIAL,600000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0065,Bag With Cake,SPECIAL,450000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0066,Love Mousse,SPECIAL,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0067,Sunset Basket,SPECIAL,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0068,Blush Basket,SPECIAL,550000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0069,White Basket,SPECIAL,775000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0070,Red Basket,SPECIAL,800000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0071,Arlena,SPECIAL,1100000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0072,Golden Basket,SPECIAL,750000,,,pending_pricelist,,Menunggu file pricelist
+KR-SPC-0020,Pink Lily,SPECIAL,550000,,,official_catalog_price,,
+KR-SPC-0021,Midnight Sun,SPECIAL,650000,,,official_catalog_price,,
+KR-SPC-0022,Golden Purple,SPECIAL,750000,,,official_catalog_price,,
+KR-SPC-0023,Light Honey,SPECIAL,550000,,,official_catalog_price,,
+KR-SPC-0024,Sunlit Blue,SPECIAL,900000,,,official_catalog_price,,
+KR-SPC-0025,Deep Soul,SPECIAL,900000,,,official_catalog_price,,
+KR-SPC-0026,Pure White,SPECIAL,1200000,,,official_catalog_price,,
+KR-SPC-0027,Bright Blue,SPECIAL,950000,,,official_catalog_price,,
+KR-SPC-0028,Royal White,SPECIAL,850000,,,official_catalog_price,,
+KR-SPC-0029,AR Royale,SPECIAL,850000,,,official_catalog_price,,
+KR-SPC-0030,AR Natural,SPECIAL,1100000,,,official_catalog_price,,
+KR-SPC-0031,AR Sunset,SPECIAL,850000,,,official_catalog_price,,
+KR-SPC-0032,AR Greenie,SPECIAL,650000,,,official_catalog_price,,
+KR-SPC-0033,AR Rustic,SPECIAL,1000000,,,official_catalog_price,,
+KR-SPC-0034,AR Pop Up Pink,SPECIAL,600000,,,official_catalog_price,,
+KR-SPC-0035,AR Sweet Pink,SPECIAL,450000,,,official_catalog_price,,
+KR-SPC-0036,AR Orchid,SPECIAL,700000,,,official_catalog_price,,
+KR-SPC-0037,Orchid A,SPECIAL,750000,,,official_catalog_price,,
+KR-SPC-0038,Orchid B,SPECIAL,750000,,,official_catalog_price,,
+KR-SPC-0039,Single Orchid,SPECIAL,550000,,,official_catalog_price,,
+KR-SPC-0040,Orchid C,SPECIAL,1500000,,,official_catalog_price,price_outlier_for_type,
+KR-SPC-0041,Royal Pink,SPECIAL,950000,,,official_catalog_price,,
+KR-SPC-0042,Combi Royale,SPECIAL,3250000,,,official_catalog_price,price_outlier_for_type,
+KR-SPC-0043,Blooming Grace,SPECIAL,900000,,,official_catalog_price,,
+KR-SPC-0044,Blue Royale,SPECIAL,3500000,,,official_catalog_price,price_outlier_for_type,
+KR-SPC-0045,True Sunset,SPECIAL,900000,,,official_catalog_price,,
+KR-SPC-0046,Earthy Vas,SPECIAL,950000,,,official_catalog_price,,
+KR-SPC-0047,Bright Yellow,SPECIAL,1050000,,,official_catalog_price,,
+KR-SPC-0048,Green Garden,SPECIAL,700000,,,official_catalog_price,,
+KR-SPC-0049,Golden Sunset,SPECIAL,1400000,,,official_catalog_price,,
+KR-SPC-0050,Sweet Cloud,SPECIAL,750000,,,official_catalog_price,,
+KR-SPC-0051,Vibrant Vas,SPECIAL,800000,,,official_catalog_price,,
+KR-SPC-0052,White Lily,SPECIAL,900000,,,official_catalog_price,,
+KR-SPC-0053,Greenedy,SPECIAL,800000,,,official_catalog_price,,
+KR-SPC-0054,Morning Vas,SPECIAL,900000,,,official_catalog_price,,
+KR-SPC-0055,AR Earthy,SPECIAL,800000,,,official_catalog_price,,
+KR-SPC-0056,AR Blue,SPECIAL,750000,,,official_catalog_price,,
+KR-SPC-0057,AR Yellow Pop,SPECIAL,750000,,,official_catalog_price,,
+KR-SPC-0058,AR Golden,SPECIAL,850000,,,official_catalog_price,,
+KR-SPC-0059,Teddy Bag Pink,SPECIAL,450000,,,official_catalog_price,,
+KR-SPC-0060,Teddy Bag Fresh,SPECIAL,500000,,,official_catalog_price,,
+KR-SPC-0061,Bag Pink,SPECIAL,400000,,,official_catalog_price,,
+KR-SPC-0062,Teddy Bag B,SPECIAL,450000,,,official_catalog_price,,
+KR-SPC-0063,Bag With Cake,SPECIAL,450000,,,official_catalog_price,,
+KR-SPC-0064,V. Strawberry,SPECIAL,600000,,,official_catalog_price,,
+KR-SPC-0065,Bag With Cake,SPECIAL,450000,,,official_catalog_price,,
+KR-SPC-0066,Love Mousse,SPECIAL,650000,,,official_catalog_price,,
+KR-SPC-0067,Sunset Basket,SPECIAL,650000,,,official_catalog_price,,
+KR-SPC-0068,Blush Basket,SPECIAL,550000,,,official_catalog_price,,
+KR-SPC-0069,White Basket,SPECIAL,775000,,,official_catalog_price,,
+KR-SPC-0070,Red Basket,SPECIAL,800000,,,official_catalog_price,,
+KR-SPC-0071,Arlena,SPECIAL,1100000,,,official_catalog_price,,
+KR-SPC-0072,Golden Basket,SPECIAL,750000,,,official_catalog_price,,
 KR-SPC-0073,Royal Basket,SPECIAL,,,,no_catalog_price,price_zero_in_source,Harga di katalog 0 atau kosong; minta harga ke pemilik
-KR-SPC-0074,Blue Basket,SPECIAL,650000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0075,Peach,SPECIAL,1300000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0076,White,SPECIAL,1000000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0077,Sunset,SPECIAL,1100000,,,pending_pricelist,,Menunggu file pricelist
-KR-SPC-0078,Sunlit White,SPECIAL,950000,,,pending_pricelist,,Menunggu file pricelist
+KR-SPC-0074,Blue Basket,SPECIAL,650000,,,official_catalog_price,,
+KR-SPC-0075,Peach,SPECIAL,1300000,,,official_catalog_price,,
+KR-SPC-0076,White,SPECIAL,1000000,,,official_catalog_price,,
+KR-SPC-0077,Sunset,SPECIAL,1100000,,,official_catalog_price,,
+KR-SPC-0078,Sunlit White,SPECIAL,950000,,,official_catalog_price,,

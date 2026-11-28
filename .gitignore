@@ -1,0 +1,33 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# macOS dan Windows
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+
+# Raw and intermediate business data (PDF katalog, hasil ekstraksi, foto, hasil cleaning)
+data/raw/
+data/reference/
+data/interim/
+data/processed/
+
+# Temporary files
+*.log
+*.tmp
+
+# Local notebook backups
+.local-backups/

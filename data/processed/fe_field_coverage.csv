@@ -2,7 +2,7 @@
 products,id,"VARCHAR(50), format prod-xxx (nanoid)",product_id (format KR-XXX-0000),needs_mapping,342 produk punya product_id stabil. Format berbeda dari FE; sepakati apakah KR-... disimpan sebagai kunci eksternal.
 products,name,VARCHAR(100),name_std,ready,342 produk. Nama kembar antar/dalam katalog tetap punya product_id berbeda.
 products,category,"VARCHAR(50), momen (Wisuda, Ulang Tahun, Anniversary)",tidak ada di katalog,not_in_catalog,"Koleksi di katalog berupa warna, jenis bunga, atau jenis rangkaian, bukan momen. Hanya 6 produk bernama 'Grad' yang bisa dipetakan ke Wisuda sebagai petunjuk. Perlu keputusan bersama FE dan pemilik."
-products,price,"INTEGER, rupiah",price_idr,pending_pricelist,339 dari 342 produk punya harga. 0 sudah cocok dengan pricelist. Sisanya menunggu pricelist atau harga kosong di katalog.
+products,price,"INTEGER, rupiah",price_idr,ready,339 dari 342 produk punya harga dari katalog resmi Kalerose 2026 (sumber harga). 3 produk berharga 0 atau kosong di katalog; perlu harga dari pemilik.
 products,stock,INTEGER,tidak ada di katalog,not_in_catalog,Katalog tidak memuat stok. Bahkan teks katalog menyebut bunga menyesuaikan stock toko.
 products,tags,"TEXT, array kata kunci untuk RAG","hint_color, hint_flower, hint_occasion, color_theme, flower_type_collection, ...",derived_unconfirmed,"187 produk punya petunjuk dari nama. Atribut resmi (koleksi, jenis) bisa langsung jadi tag. Petunjuk perlu konfirmasi."
 products,description,TEXT,collection_knowledge + product_knowledge,partial,"Katalog tidak punya deskripsi per produk. Yang ada narasi per koleksi (disalin apa adanya, bahasa Inggris) dan kalimat singkat yang disusun dari fakta terstruktur."
