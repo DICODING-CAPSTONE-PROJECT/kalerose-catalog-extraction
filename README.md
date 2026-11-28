@@ -28,16 +28,16 @@ python -m pip install -r requirements.txt
 
 Pilih kernel `.venv` di VS Code, lalu jalankan notebook di folder `notebooks/` berurutan dari 01 sampai 08. Setiap notebook membaca hasil notebook sebelumnya dan bisa dijalankan dari root proyek maupun dari folder `notebooks/`.
 
-PDF sumber dan foto produk tidak ada di GitHub. Letakkan salinan kerja yang berizin di `data/raw/` (empat katalog) dan `data/reference/` (`Database_Calerose.pdf`), lalu cocokkan hash SHA-256 dengan `outputs/reports/source_audit.csv`.
+PDF katalog, foto produk, dan hasil olahan data sudah ada di folder `data/` pada repo ini, jadi pipeline bisa langsung dijalankan setelah repo di-clone. Hash SHA-256 PDF bisa dicocokkan dengan `outputs/reports/source_audit.csv`.
 
 ## Isi proyek
 - `notebooks/`: delapan notebook pipeline, urutan 01 sampai 08.
 - `outputs/handover/`: paket hasil akhir yang diserahkan ke tim lain.
 - `outputs/reports/`: laporan pemeriksaan, seperti audit sumber dan exception report.
-- `data/raw/`: empat PDF katalog sumber (tidak di GitHub).
-- `data/reference/`: `Database_Calerose.pdf`, acuan schema dari tim FE (tidak di GitHub).
-- `data/interim/`: hasil ekstraksi mentah dan foto produk (tidak di GitHub).
-- `data/processed/`: hasil cleaning dan Product Master (tidak di GitHub).
+- `data/raw/`: empat PDF katalog sumber.
+- `data/reference/`: `Database_Calerose.pdf`, acuan schema dari tim FE.
+- `data/interim/`: hasil ekstraksi mentah dan foto produk (`images/`).
+- `data/processed/`: hasil cleaning dan Product Master.
 - `requirements.txt`: daftar library Python.
 
 ## Alur notebook
@@ -68,7 +68,6 @@ Harga, aturan, dan layanan:
 - `service_rates_money.csv`: tarif jasa Money Bouquet per rentang lembar (bukan produk).
 
 Untuk tim FE:
-
 - `fe_field_coverage.csv`: kolom tabel `products` FE yang bisa diisi dari katalog.
 
 Dokumentasi dan kontrol kualitas:
@@ -96,7 +95,7 @@ Dokumentasi dan kontrol kualitas:
 Semua data berasal dari empat katalog PDF dan belum diverifikasi pemilik bisnis. Hal yang masih terbuka:
 - **Harga:** 3 produk berharga kosong atau 0 (`KR-ART-0058`, `KR-SPC-0019`, `KR-SPC-0073`) menunggu harga dari pemilik. Harga berstatus `pending_pricelist` belum divalidasi pricelist terpisah.
 - **Schema FE:** `fe_field_coverage.csv` mengacu pada schema di `Database_Calerose.pdf`. Belum disamakan dengan backend terbaru, jadi format `product_id`, `category`, `price`, dan `image_url` masih perlu dikonfirmasi bersama tim backend.
-- **Kategori momen, stok, dan URL foto:** tidak ada di katalog. Foto masih berupa file lokal di `data/interim/images/`, belum berupa URL.
+- **Kategori momen, stok, dan URL foto:** tidak ada di katalog. Foto ada di `data/interim/images/` sebagai file, belum berupa URL.
 - **Money Bouquet:** hanya punya tarif per jumlah lembar dan foto galeri, bukan produk bernama. Aturan bunga pemanis, tukar uang, dan paperbag masih menunggu konfirmasi.
 - **Approval:** semua produk berstatus `pending`.
 
