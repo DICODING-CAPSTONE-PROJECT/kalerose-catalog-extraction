@@ -1,4 +1,4 @@
-# Kalerose Catalog Data — Paket Handover
+# Kalerose Catalog Data
 Dibuat dari empat katalog PDF (Fresh Flower, Artificial Flower, Special Arrangements, Money Bouquet) 2026.
 
 ## Ringkasan
