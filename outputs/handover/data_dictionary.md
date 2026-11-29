@@ -13,8 +13,9 @@ Product Master: satu baris per kandidat produk, ID stabil. Dipakai oleh: Transak
 | `product_type` | text | Jenis produk dari katalog sumber: fresh_flower, artificial_flower, special_arrangement. | artificial_flower | 0 |
 | `collection` | text | Koleksi/edisi tempat produk muncul di katalog (mis. Pink, Bloombox, Vas). | Pink | 0 |
 | `collection_type` | text | Jenis pengelompokan koleksi: color_theme, flower_type, arrangement_type, product_line. | color_theme | 0 |
-| `price_idr` | integer | Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-'. | 450000 | 3 |
-| `price_status` | text | Status harga: ok, price_adjusted (harga menyesuaikan, konfirmasi admin toko), by_request (konfirmasi admin toko), zero_in_source, missing_in_source, unparseable. | ok | 0 |
+| `price_idr` | integer | Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-' (jangan dianggap gratis; lihat price_status). Jangan dipakai untuk perhitungan bila kosong. | 450000 | 3 |
+| `price_status` | text | Status harga: ok (harga angka dari katalog), price_adjusted (harga menyesuaikan/custom, hubungi admin toko untuk harga), by_request (produk by request, hubungi admin toko untuk harga dan ketersediaan), zero_in_source, missing_in_source, unparseable. price_adjusted dan by_request berasal dari konfirmasi tim/admin toko, bukan katalog (lihat BR25 dan BR26 di business_rules.csv). | ok | 0 |
+| `price_display` | text | Teks harga siap tampil untuk dashboard/website: 'Rp650.000' bila price_status = ok, 'Harga menyesuaikan' bila price_adjusted, 'By request' bila by_request. Diturunkan dari price_status dan price_idr, bukan data sumber. | Rp450.000 | 0 |
 | `image_file` | text | Path relatif ke file foto produk (JPEG). Belum berupa URL. | data/interim/images/artificial/artificial_p008_1.jpg | 0 |
 | `source_catalog` | text | Katalog sumber: FRESH, ARTIFICIAL, SPECIAL, MONEY. | ARTIFICIAL | 0 |
 | `source_file` | text | Nama file PDF sumber. | Catalogue Artificial Flower Kalerose 2026.pdf | 0 |
@@ -42,8 +43,9 @@ Atribut terstruktur produk (resmi dan petunjuk dari nama). Dipakai oleh: Website
 | `flower_type_collection` | text | Jenis bunga koleksi (resmi), kosong jika koleksi bukan berbasis jenis bunga. | Lily | 310 |
 | `arrangement_type` | text | Jenis rangkaian koleksi (resmi): Bloombox, Vas, Bag & Cake, Standing. | Bloombox | 264 |
 | `product_line` | text | Lini produk koleksi (resmi), mis. Pelite. | Pelite | 334 |
-| `price_idr` | integer | Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-'. | 450000 | 3 |
-| `price_status` | text | Status harga: ok, price_adjusted (harga menyesuaikan, konfirmasi admin toko), by_request (konfirmasi admin toko), zero_in_source, missing_in_source, unparseable. | ok | 0 |
+| `price_idr` | integer | Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-' (jangan dianggap gratis; lihat price_status). Jangan dipakai untuk perhitungan bila kosong. | 450000 | 3 |
+| `price_status` | text | Status harga: ok (harga angka dari katalog), price_adjusted (harga menyesuaikan/custom, hubungi admin toko untuk harga), by_request (produk by request, hubungi admin toko untuk harga dan ketersediaan), zero_in_source, missing_in_source, unparseable. price_adjusted dan by_request berasal dari konfirmasi tim/admin toko, bukan katalog (lihat BR25 dan BR26 di business_rules.csv). | ok | 0 |
+| `price_display` | text | Teks harga siap tampil untuk dashboard/website: 'Rp650.000' bila price_status = ok, 'Harga menyesuaikan' bila price_adjusted, 'By request' bila by_request. Diturunkan dari price_status dan price_idr, bukan data sumber. | Rp450.000 | 0 |
 | `image_file` | text | Path relatif ke file foto produk (JPEG). Belum berupa URL. | data/interim/images/artificial/artificial_p008_1.jpg | 0 |
 | `hint_color` | text | PETUNJUK dari kata warna di nama produk. Belum dikonfirmasi. | pink | 201 |
 | `hint_flower` | text | PETUNJUK dari kata jenis bunga di nama produk. Belum dikonfirmasi. | tulip | 291 |
@@ -65,7 +67,7 @@ Kalimat pengetahuan per produk + status kesiapan RAG. Dipakai oleh: Chatbot RAG.
 |---|---|---|---|---|
 | `product_id` | text | ID unik dan stabil untuk produk, format KR-<FRE\|ART\|SPC>-0000. Dipakai sebagai penghubung ke data transaksi dan knowledge. Tidak berubah walau dijalankan ulang. | KR-ART-0001 | 0 |
 | `name_std` | text | Nama produk yang sudah distandarkan (Title Case, tanpa underscore). Tidak dikoreksi bila diduga typo. | Pink Bloom | 0 |
-| `knowledge_text` | text | Satu kalimat per produk, hanya dari fakta terstruktur (nama, jenis, koleksi, harga). Bahasa Indonesia. | Pink Bloom adalah bunga artifisial dari koleksi Pink (tema warna) di katalog Kal | 0 |
+| `knowledge_text` | text | Satu kalimat per produk, dari fakta terstruktur (nama, jenis, koleksi, harga). Untuk produk price_adjusted dan by_request ditambah keterangan dari konfirmasi tim/admin toko (bukan dari katalog; lihat BR25 dan BR26). Bahasa Indonesia. | Pink Bloom adalah bunga artifisial dari koleksi Pink (tema warna) di katalog Kal | 0 |
 | `collection_key` | text | Kunci ke collection_knowledge.csv, format KATALOG\|Koleksi. | ARTIFICIAL\|Pink | 0 |
 | `rag_status` | text | ready, needs_confirmation, atau no_price. Menentukan boleh tidaknya dipakai chatbot. | ready | 0 |
 | `price_validation_result` | text | Hasil validasi harga dari price_validation.csv. | official_catalog_price | 0 |
@@ -80,10 +82,10 @@ Hasil validasi harga dan penanda. Dipakai oleh: Semua. Baris: 342.
 | `product_id` | text | ID unik dan stabil untuk produk, format KR-<FRE\|ART\|SPC>-0000. Dipakai sebagai penghubung ke data transaksi dan knowledge. Tidak berubah walau dijalankan ulang. | KR-ART-0001 | 0 |
 | `name_std` | text | Nama produk yang sudah distandarkan (Title Case, tanpa underscore). Tidak dikoreksi bila diduga typo. | Pink Bloom | 0 |
 | `source_catalog` | text | Katalog sumber: FRESH, ARTIFICIAL, SPECIAL, MONEY. | ARTIFICIAL | 0 |
-| `price_idr` | integer | Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-'. | 450000 | 3 |
+| `price_idr` | integer | Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-' (jangan dianggap gratis; lihat price_status). Jangan dipakai untuk perhitungan bila kosong. | 450000 | 3 |
 | `pricelist_price_idr` | text | Harga dari file pricelist terpisah. Kosong karena saat ini tidak ada pricelist terpisah. |  | 342 |
 | `price_diff` | text | Selisih harga katalog dikurangi harga pricelist terpisah. Kosong karena tidak ada pricelist terpisah (sumber harga = katalog resmi Kalerose). |  | 342 |
-| `validation_result` | text | official_catalog_price (harga valid dari katalog resmi Kalerose, dipakai sebagai sumber harga) atau no_catalog_price (harga 0 atau kosong di katalog). Nilai match, mismatch, not_in_pricelist, dst. hanya muncul bila ada pricelist terpisah. | official_catalog_price | 0 |
+| `validation_result` | text | official_catalog_price (harga valid dari katalog resmi Kalerose, dipakai sebagai sumber harga), price_adjusted (harga di katalog 0 atau '-', harga menyesuaikan dan perlu konfirmasi admin toko), by_request (harga di katalog 0, produk dipesan by request, hubungi admin), atau no_catalog_price (harga 0 atau kosong di katalog tanpa penjelasan status). Saat ini no_catalog_price seharusnya tidak muncul. Nilai match, mismatch, not_in_pricelist, dst. hanya muncul bila ada pricelist terpisah. | official_catalog_price | 0 |
 | `internal_flags` | text | Penanda validasi internal (harga ganjil, pencilan, nama kembar harga beda), dipisah ';'. | price_outlier_for_type | 327 |
 | `action_needed` | text | Tindakan yang disarankan untuk baris ini. |  | 342 |
 
@@ -106,7 +108,7 @@ Narasi koleksi (disalin dari katalog). Dipakai oleh: Chatbot RAG. Baris: 27.
 
 ## policy_knowledge.csv
 
-Aturan, add-on, tarif dalam potongan teks + include_in_rag. Dipakai oleh: Chatbot RAG. Baris: 43.
+Aturan, add-on, tarif dalam potongan teks + include_in_rag. Dipakai oleh: Chatbot RAG. Baris: 44.
 
 | Kolom | Tipe | Deskripsi | Contoh | Kosong |
 |---|---|---|---|---|
@@ -121,14 +123,14 @@ Aturan, add-on, tarif dalam potongan teks + include_in_rag. Dipakai oleh: Chatbo
 
 ## business_rules.csv
 
-Aturan bisnis dengan kutipan sumber. Dipakai oleh: Semua. Baris: 26.
+Aturan bisnis dengan kutipan sumber. Dipakai oleh: Semua. Baris: 27.
 
 | Kolom | Tipe | Deskripsi | Contoh | Kosong |
 |---|---|---|---|---|
-| `rule_id` | text | ID aturan: BRxx (kutipan katalog) atau GAPxx (informasi yang tidak tertulis). | BR01 | 0 |
+| `rule_id` | text | ID aturan: BRxx (kutipan katalog; BR25 dan BR26 berasal dari konfirmasi tim, bukan katalog) atau GAPxx (informasi yang tidak tertulis). | BR01 | 0 |
 | `rule_type` | text | Jenis aturan: payment, deposit, delivery, lead_time, inclusion, cash_value, dll. | payment | 0 |
 | `rule_summary` | text | Ringkasan satu aturan. | Pembayaran penuh (lunas) via transfer setelah invoice diberikan | 0 |
-| `source_quote` | text | Kutipan asli (huruf kecil) yang diperiksa keberadaannya di teks katalog. | pembayaran secara penuh (lunas) | 2 |
+| `source_quote` | text | Kutipan asli (huruf kecil) yang diperiksa keberadaannya di teks katalog. | pembayaran secara penuh (lunas) | 3 |
 | `found_in` | text | Halaman tempat kutipan ditemukan (katalog:halaman). | FRESH:2; ARTIFICIAL:2; SPECIAL:2; MONEY:2 | 0 |
 | `verified` | boolean | True bila kutipan ada di teks katalog (bukan jaminan ringkasan benar). | True | 0 |
 | `status` | text | candidate, needs_confirmation, unverified. | candidate | 0 |
@@ -144,7 +146,7 @@ Add-on (bukan produk). Dipakai oleh: Website/API, RAG. Baris: 10.
 | `item_class` | text | Selalu 'add_on' (bukan produk). | add_on | 0 |
 | `name_std` | text | Nama produk yang sudah distandarkan (Title Case, tanpa underscore). Tidak dikoreksi bila diduga typo. | Premium Gold Stick | 0 |
 | `price_raw` | text | Harga di katalog apa adanya (mis. 15K, Free). | 15K | 0 |
-| `price_idr` | integer | Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-'. | 15000 | 0 |
+| `price_idr` | integer | Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-' (jangan dianggap gratis; lihat price_status). Jangan dipakai untuk perhitungan bila kosong. | 15000 | 0 |
 | `price_type` | text | free atau paid. | paid | 0 |
 | `condition_note` | text | Catatan ketentuan (mis. Paperbag). | Teks sumber: 'Paperbag free min purchase 250.000' dengan harga 10k. Kemungkinan: | 9 |
 | `source_pages` | text | Halaman sumber, format KATALOG:halaman dipisah ';'. | FRESH:5; ARTIFICIAL:5; SPECIAL:5; MONEY:6 | 0 |
@@ -161,7 +163,7 @@ Tarif jasa Money Bouquet per rentang lembar (bukan produk). Dipakai oleh: Websit
 | `unit` | text | Satuan tarif: lembar. | lembar | 0 |
 | `min_units` | integer | Jumlah lembar minimum rentang. | 1 | 0 |
 | `max_units` | text | Jumlah lembar maksimum rentang. Kosong untuk '>100'. | 20.0 | 1 |
-| `price_idr` | text | Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-'. | 280000.0 | 1 |
+| `price_idr` | text | Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-' (jangan dianggap gratis; lihat price_status). Jangan dipakai untuk perhitungan bila kosong. | 280000.0 | 1 |
 | `price_type` | text | fixed atau contact_us. | fixed | 0 |
 | `price_raw` | text | Harga di katalog apa adanya (mis. 280K). | 280K | 0 |
 | `tier_raw` | text | Rentang lembar di katalog apa adanya. | 1 – 20 | 0 |
@@ -194,23 +196,23 @@ Registri ID: jangan dihapus, menjaga ID tetap stabil. Dipakai oleh: Tim data. Ba
 
 ## exception_report.csv
 
-Temuan dan pertanyaan yang belum terjawab. Dipakai oleh: Semua. Baris: 30.
+Temuan dan pertanyaan yang belum terjawab. Dipakai oleh: Semua. Baris: 33.
 
 | Kolom | Tipe | Deskripsi | Contoh | Kosong |
 |---|---|---|---|---|
 | `exception_id` | text | Nomor temuan dalam satu run (EX-001, ...). | EX-001 | 0 |
 | `severity` | text | critical, high, medium, info. | high | 0 |
 | `category` | text | Kategori temuan (id, price, name, duplicate, image, category, knowledge, business_rule, schema, source). | schema | 0 |
-| `item_ref` | text | product_id atau rule_id yang terdampak (kosong bila banyak baris). | AO-10 | 13 |
+| `item_ref` | text | product_id atau rule_id yang terdampak (kosong bila banyak baris). | AO-10 | 15 |
 | `description` | text | Isi temuan. | Kolom 'category' tabel products FE berupa momen (Wisuda, Ulang Tahun, Anniversar | 0 |
 | `evidence` | text | Bukti singkat. | hanya 6 produk bernama 'Grad' yang bisa dipetakan sebagai petunjuk | 2 |
-| `question` | text | Pertanyaan yang perlu dijawab. | Bagaimana kategori momen akan diisi? Apakah FE/pemilik menyediakan pemetaan prod | 10 |
+| `question` | text | Pertanyaan yang perlu dijawab. | Bagaimana kategori momen akan diisi? Apakah FE/pemilik menyediakan pemetaan prod | 12 |
 | `ask_who` | text | owner, FE, team, atau none. | FE | 0 |
 | `status` | text | open sampai dijawab (diubah manual). | open | 0 |
 
 ## qa_checks.csv
 
-Hasil pemeriksaan kualitas. Dipakai oleh: Tim data. Baris: 38.
+Hasil pemeriksaan kualitas. Dipakai oleh: Tim data. Baris: 39.
 
 | Kolom | Tipe | Deskripsi | Contoh | Kosong |
 |---|---|---|---|---|

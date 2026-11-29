@@ -15,9 +15,10 @@ QA06-source_file,missing,Kolom wajib 'source_file' terisi semua,0,True
 QA06-source_page,missing,Kolom wajib 'source_page' terisi semua,0,True
 QA06-position_on_page,missing,Kolom wajib 'position_on_page' terisi semua,0,True
 QA06-raw_id,missing,Kolom wajib 'raw_id' terisi semua,0,True
+QA06-price_display,missing,Kolom wajib 'price_display' terisi semua,0,True
 QA07,category,Semua koleksi terpetakan (collection_type bukan 'unmapped'),0,True
 QA08,category,product_type hanya fresh_flower / artificial_flower / special_arrangement,0,True
-QA09,price,Semua produk punya harga valid (price_status = ok),0,True
+QA09,price,"Semua produk punya status harga yang dikenali (ok, price_adjusted, by_request)",0,True
 QA10,price,Tidak ada harga negatif atau nol di antara harga terisi,0,True
 QA11,price,Harga kelipatan 5.000,0,True
 QA12,duplicate,Tidak ada nama kembar dalam satu katalog,10,False
