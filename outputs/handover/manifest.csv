@@ -4,13 +4,13 @@ product_attributes.csv,Atribut terstruktur produk (resmi dan petunjuk dari nama)
 product_knowledge.csv,Kalimat pengetahuan per produk + status kesiapan RAG,Chatbot RAG,342,a113d75adb7b2491a29ab0628096661f3ad4ec8e3de6bb79c0b5927207d0526f
 price_validation.csv,Hasil validasi harga dan penanda,Semua,342,f59ef351394326adf7ec4321c682dd8d855318941194126f4e1c964aa8b62f5d
 collection_knowledge.csv,Narasi koleksi (disalin dari katalog),Chatbot RAG,27,5e824258a988766ea0eb8ee345586cb192177241b1f2f9c32ec76f3e59e5e864
-policy_knowledge.csv,"Aturan, add-on, tarif dalam potongan teks + include_in_rag",Chatbot RAG,44,4eefa2d8adb6938d1c3daa639ab6af26c0b4d0c56848e3e105d1cd99da729d9f
-business_rules.csv,Aturan bisnis dengan kutipan sumber,Semua,27,3d416c2069f217f51f93f1ea7dee9cb0c2c1fb62025f5f1c5a615410c23e7270
+policy_knowledge.csv,"Aturan, add-on, tarif dalam potongan teks + include_in_rag",Chatbot RAG,44,7f3edea76f789c742861d38d91b2284fb84ec7404dd2eb59af5b6a98c64825f7
+business_rules.csv,Aturan bisnis dengan kutipan sumber,Semua,27,607e96fc5a4230e36fcb13325691080d2a6aec4fa41e1eab687a325cd183c503
 addons_clean.csv,Add-on (bukan produk),"Website/API, RAG",10,34a00349b457ae2845677d5a9205d4de9fb8658f2f9e3e07c68eaf28045cc8d3
 service_rates_money.csv,Tarif jasa Money Bouquet per rentang lembar (bukan produk),"Website/API, RAG",7,b4b3e643afbb3bf743b8ec77950146606584bab28cd394f6453e20649e29d023
 fe_field_coverage.csv,Kolom tabel products FE mana yang bisa diisi dari katalog,FE (Website/API),9,2ef2fdf59068704ed5f359bfac6615c38fa2e606f9a421b5d1256b5e45262c07
 product_id_registry.csv,"Registri ID: jangan dihapus, menjaga ID tetap stabil",Tim data,342,777b4d24c7b8d18193bced114255c57cf9a65bf6b85fc56e978d03d31fd18432
-exception_report.csv,Temuan dan pertanyaan yang belum terjawab,Semua,33,f2f4d1dfb1ed9fe0048f0dd9dd4b6dbfa152b8ab25389ae6d8096d730950c72f
+exception_report.csv,Temuan dan pertanyaan yang belum terjawab,Semua,33,c5b8e8624758c445f64c9acec615c8a4853b7310b23609c2409c47c4749bfa54
 qa_checks.csv,Hasil pemeriksaan kualitas,Tim data,39,eaaf5faeb3acf63a852cf8c98fa696777781b41c652b430c675f6a0d3b0da960
 cleaning_log.csv,Log aturan cleaning,Tim data,8,7e57acc3fa97245e324bbf0d7a8cfab7bb780d53b18bdba1ce8153fb31d85164
 source_audit.csv,Audit sumber PDF (hash SHA-256),Tim data,4,92dbea9688e29016dc8546b87e2334d4488782e39aef95996870f7b516d9ed2c
