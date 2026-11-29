@@ -12,8 +12,6 @@ Targetnya bukan sekadar hasil ekstraksi PDF, tetapi dataset produk yang **terstr
 - Pertanyaan terbuka untuk owner/FE/tim: **22** (lihat `exception_report.csv`, kolom `ask_who`)
 - Status approval: semua `pending`
 
-> Angka di atas berasal dari run notebook sebelumnya. Setelah notebook 04 sampai 08 dijalankan ulang, cocokkan lagi dengan `outputs/reports/exception_report.csv`, `qa_checks.csv`, dan `manifest.csv`.
-
 Katalog Money Bouquet berbeda dari tiga katalog lain: isinya **tarif jasa per jumlah lembar** dan foto galeri, bukan produk bernama. Karena itu Money Bouquet tidak masuk Product Master, tetapi disimpan di `service_rates_money.csv`.
 
 ## Jalankan pipeline katalog
