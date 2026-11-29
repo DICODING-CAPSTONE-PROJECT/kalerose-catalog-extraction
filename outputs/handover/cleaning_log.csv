@@ -3,7 +3,7 @@ C01,Standarkan nama: Title Case + hapus underscore/spasi ganda (rows_affected = 
 C02,"Ubah harga ke integer rupiah; 0 dan - tidak diisi, diberi price_status",342,342,3
 C03,Tentukan product_type dari katalog sumber,342,342,342
 C04,Petakan category_raw ke collection dan collection_type; yang tidak dikenal diberi unmapped,342,342,342
-C05,"Tandai ar_prefix, suspected_typo, footer_label_mismatch, zero_or_missing_price (tanpa mengubah data)",342,342,43
+C05,"Tandai ar_prefix, suspected_typo, footer_label_mismatch, zero_or_missing_price (tanpa mengubah data)",342,342,41
 C06,Tandai nama kembar (dalam katalog dan antar katalog); tidak digabung,342,342,37
 C07,Ekstrak add-on dari halaman Add Ons (identik di 4 katalog),10,10,10
 C08,Ubah tabel harga Money Bouquet menjadi tarif layanan per rentang lembar,7,7,7

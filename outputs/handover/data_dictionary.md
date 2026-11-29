@@ -14,7 +14,7 @@ Product Master: satu baris per kandidat produk, ID stabil. Dipakai oleh: Transak
 | `collection` | text | Koleksi/edisi tempat produk muncul di katalog (mis. Pink, Bloombox, Vas). | Pink | 0 |
 | `collection_type` | text | Jenis pengelompokan koleksi: color_theme, flower_type, arrangement_type, product_line. | color_theme | 0 |
 | `price_idr` | integer | Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-'. | 450000 | 3 |
-| `price_status` | text | Status harga di sumber: ok, zero_in_source, missing_in_source, unparseable. | ok | 0 |
+| `price_status` | text | Status harga: ok, price_adjusted (harga menyesuaikan, konfirmasi admin toko), by_request (konfirmasi admin toko), zero_in_source, missing_in_source, unparseable. | ok | 0 |
 | `image_file` | text | Path relatif ke file foto produk (JPEG). Belum berupa URL. | data/interim/images/artificial/artificial_p008_1.jpg | 0 |
 | `source_catalog` | text | Katalog sumber: FRESH, ARTIFICIAL, SPECIAL, MONEY. | ARTIFICIAL | 0 |
 | `source_file` | text | Nama file PDF sumber. | Catalogue Artificial Flower Kalerose 2026.pdf | 0 |
@@ -23,7 +23,7 @@ Product Master: satu baris per kandidat produk, ID stabil. Dipakai oleh: Transak
 | `raw_id` | text | ID baris di data mentah hasil ekstraksi (data/interim/products_raw.csv). Untuk menelusuri ke sumber. | RAW-ART-0001 | 0 |
 | `validation_status` | text | candidate = tidak ada masalah terdeteksi; needs_confirmation = ada hal yang harus dikonfirmasi. Bukan persetujuan bisnis. | candidate | 0 |
 | `approval_status` | text | Persetujuan pemilik bisnis. Selalu 'pending' sampai ada persetujuan nyata. | pending | 0 |
-| `review_reasons` | text | Alasan produk perlu ditinjau (price:..., flag:..., dup_name_in_catalog), dipisah ';'. | dup_name_in_catalog | 291 |
+| `review_reasons` | text | Alasan produk perlu ditinjau (price:..., flag:..., dup_name_in_catalog), dipisah ';'. | dup_name_in_catalog | 293 |
 
 ## product_attributes.csv
 
@@ -43,7 +43,7 @@ Atribut terstruktur produk (resmi dan petunjuk dari nama). Dipakai oleh: Website
 | `arrangement_type` | text | Jenis rangkaian koleksi (resmi): Bloombox, Vas, Bag & Cake, Standing. | Bloombox | 264 |
 | `product_line` | text | Lini produk koleksi (resmi), mis. Pelite. | Pelite | 334 |
 | `price_idr` | integer | Harga produk dalam rupiah (integer). Kosong bila harga di katalog 0 atau '-'. | 450000 | 3 |
-| `price_status` | text | Status harga di sumber: ok, zero_in_source, missing_in_source, unparseable. | ok | 0 |
+| `price_status` | text | Status harga: ok, price_adjusted (harga menyesuaikan, konfirmasi admin toko), by_request (konfirmasi admin toko), zero_in_source, missing_in_source, unparseable. | ok | 0 |
 | `image_file` | text | Path relatif ke file foto produk (JPEG). Belum berupa URL. | data/interim/images/artificial/artificial_p008_1.jpg | 0 |
 | `hint_color` | text | PETUNJUK dari kata warna di nama produk. Belum dikonfirmasi. | pink | 201 |
 | `hint_flower` | text | PETUNJUK dari kata jenis bunga di nama produk. Belum dikonfirmasi. | tulip | 291 |
@@ -84,8 +84,8 @@ Hasil validasi harga dan penanda. Dipakai oleh: Semua. Baris: 342.
 | `pricelist_price_idr` | text | Harga dari file pricelist terpisah. Kosong karena saat ini tidak ada pricelist terpisah. |  | 342 |
 | `price_diff` | text | Selisih harga katalog dikurangi harga pricelist terpisah. Kosong karena tidak ada pricelist terpisah (sumber harga = katalog resmi Kalerose). |  | 342 |
 | `validation_result` | text | official_catalog_price (harga valid dari katalog resmi Kalerose, dipakai sebagai sumber harga) atau no_catalog_price (harga 0 atau kosong di katalog). Nilai match, mismatch, not_in_pricelist, dst. hanya muncul bila ada pricelist terpisah. | official_catalog_price | 0 |
-| `internal_flags` | text | Penanda validasi internal (harga ganjil, pencilan, nama kembar harga beda), dipisah ';'. | price_outlier_for_type | 324 |
-| `action_needed` | text | Tindakan yang disarankan untuk baris ini. | Harga di katalog 0 atau kosong; minta harga ke pemilik | 339 |
+| `internal_flags` | text | Penanda validasi internal (harga ganjil, pencilan, nama kembar harga beda), dipisah ';'. | price_outlier_for_type | 327 |
+| `action_needed` | text | Tindakan yang disarankan untuk baris ini. |  | 342 |
 
 ## collection_knowledge.csv
 
@@ -190,22 +190,22 @@ Registri ID: jangan dihapus, menjaga ID tetap stabil. Dipakai oleh: Tim data. Ba
 |---|---|---|---|---|
 | `source_key` | text | Kunci sumber: katalog\|halaman\|posisi\|nama asli. | ARTIFICIAL\|8\|1\|PINK BLOOM | 0 |
 | `product_id` | text | ID yang pernah diberikan. Tidak pernah dipakai ulang. | KR-ART-0001 | 0 |
-| `assigned_on` | text | Tanggal ID diberikan (UTC). | 2026-11-27 | 0 |
+| `assigned_on` | text | Tanggal ID diberikan (UTC). | 2026-11-29 | 0 |
 
 ## exception_report.csv
 
-Temuan dan pertanyaan yang belum terjawab. Dipakai oleh: Semua. Baris: 33.
+Temuan dan pertanyaan yang belum terjawab. Dipakai oleh: Semua. Baris: 30.
 
 | Kolom | Tipe | Deskripsi | Contoh | Kosong |
 |---|---|---|---|---|
 | `exception_id` | text | Nomor temuan dalam satu run (EX-001, ...). | EX-001 | 0 |
 | `severity` | text | critical, high, medium, info. | high | 0 |
-| `category` | text | Kategori temuan (id, price, name, duplicate, image, category, knowledge, business_rule, schema, source). | price | 0 |
-| `item_ref` | text | product_id atau rule_id yang terdampak (kosong bila banyak baris). | KR-ART-0058 | 13 |
-| `description` | text | Isi temuan. | Harga di katalog zero_in_source untuk 'Beauty Peach' (ARTIFICIAL hal 28) | 0 |
-| `evidence` | text | Bukti singkat. | price_raw tidak berformat harga; price_status=zero_in_source | 2 |
-| `question` | text | Pertanyaan yang perlu dijawab. | Berapa harga 'Beauty Peach'? Atau apakah produk ini tidak dijual / hanya contoh? | 10 |
-| `ask_who` | text | owner, FE, team, atau none. | owner | 0 |
+| `category` | text | Kategori temuan (id, price, name, duplicate, image, category, knowledge, business_rule, schema, source). | schema | 0 |
+| `item_ref` | text | product_id atau rule_id yang terdampak (kosong bila banyak baris). | AO-10 | 13 |
+| `description` | text | Isi temuan. | Kolom 'category' tabel products FE berupa momen (Wisuda, Ulang Tahun, Anniversar | 0 |
+| `evidence` | text | Bukti singkat. | hanya 6 produk bernama 'Grad' yang bisa dipetakan sebagai petunjuk | 2 |
+| `question` | text | Pertanyaan yang perlu dijawab. | Bagaimana kategori momen akan diisi? Apakah FE/pemilik menyediakan pemetaan prod | 10 |
+| `ask_who` | text | owner, FE, team, atau none. | FE | 0 |
 | `status` | text | open sampai dijawab (diubah manual). | open | 0 |
 
 ## qa_checks.csv
