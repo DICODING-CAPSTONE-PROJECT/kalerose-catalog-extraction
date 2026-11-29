@@ -9,7 +9,7 @@ Targetnya bukan sekadar hasil ekstraksi PDF, tetapi dataset produk yang **terstr
 - Produk dengan harga tetap di katalog: **339**
 - Produk tanpa harga tetap: **3**, sudah dijelaskan admin toko (`price_adjusted`: 2, `by_request`: 1). Lihat bagian [Status harga dan tampilan harga](#status-harga-dan-tampilan-harga).
 - Status RAG produk: `ready` 293, `needs_confirmation` 49, `no_price` 0
-- Pertanyaan terbuka untuk owner/FE/tim: **22** (lihat `exception_report.csv`, kolom `ask_who`)
+- Pertanyaan terbuka untuk owner/FE/tim: **21** (lihat `exception_report.csv`, kolom `ask_who`)
 - Status approval: semua `pending`
 
 Katalog Money Bouquet berbeda dari tiga katalog lain: isinya **tarif jasa per jumlah lembar** dan foto galeri, bukan produk bernama. Karena itu Money Bouquet tidak masuk Product Master, tetapi disimpan di `service_rates_money.csv`.

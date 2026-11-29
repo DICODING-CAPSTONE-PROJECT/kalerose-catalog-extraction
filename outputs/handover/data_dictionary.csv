@@ -63,7 +63,7 @@ collection_knowledge.csv,collection_key,text,"Kunci koleksi, format KATALOG|Kole
 collection_knowledge.csv,source_catalog,text,"Katalog sumber: FRESH, ARTIFICIAL, SPECIAL, MONEY.",ARTIFICIAL,27,0,4
 collection_knowledge.csv,collection,text,"Koleksi/edisi tempat produk muncul di katalog (mis. Pink, Bloombox, Vas).",Blue,27,0,19
 collection_knowledge.csv,n_products,integer,Jumlah produk di koleksi ini.,16,27,0,9
-collection_knowledge.csv,intro_text,text,"Narasi pembuka koleksi, disalin dari katalog (Inggris).","A blue flower bouquet embodies calm, serenity, and wisdom. The color blue peace,",27,1,19
+collection_knowledge.csv,intro_text,text,"Narasi pembuka koleksi, disalin dari katalog (Inggris).","A blue flower bouquet embodies calm, serenity, and wisdom. The color blue symbol",27,1,19
 collection_knowledge.csv,intro_check,text,"ok, check_end (periksa akhir kalimat), atau missing.",ok,27,0,2
 collection_knowledge.csv,persona_text,text,"Narasi 'suited for' (cocok untuk siapa) koleksi, disalin dari katalog (Inggris).","suited for people who are calm, thoughtful, and introspective. It matches those ",27,6,14
 collection_knowledge.csv,persona_check,text,"ok, check_end, atau missing.",ok,27,0,2

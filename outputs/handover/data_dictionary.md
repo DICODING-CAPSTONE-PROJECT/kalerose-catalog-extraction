@@ -99,7 +99,7 @@ Narasi koleksi (disalin dari katalog). Dipakai oleh: Chatbot RAG. Baris: 27.
 | `source_catalog` | text | Katalog sumber: FRESH, ARTIFICIAL, SPECIAL, MONEY. | ARTIFICIAL | 0 |
 | `collection` | text | Koleksi/edisi tempat produk muncul di katalog (mis. Pink, Bloombox, Vas). | Blue | 0 |
 | `n_products` | integer | Jumlah produk di koleksi ini. | 16 | 0 |
-| `intro_text` | text | Narasi pembuka koleksi, disalin dari katalog (Inggris). | A blue flower bouquet embodies calm, serenity, and wisdom. The color blue peace, | 1 |
+| `intro_text` | text | Narasi pembuka koleksi, disalin dari katalog (Inggris). | A blue flower bouquet embodies calm, serenity, and wisdom. The color blue symbol | 1 |
 | `intro_check` | text | ok, check_end (periksa akhir kalimat), atau missing. | ok | 0 |
 | `persona_text` | text | Narasi 'suited for' (cocok untuk siapa) koleksi, disalin dari katalog (Inggris). | suited for people who are calm, thoughtful, and introspective. It matches those  | 6 |
 | `persona_check` | text | ok, check_end, atau missing. | ok | 0 |
